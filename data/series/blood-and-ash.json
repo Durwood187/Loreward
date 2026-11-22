@@ -1,0 +1,1980 @@
+{
+  "$schema": "../schema.json",
+  "id": "blood-and-ash",
+  "name": "Blood and Ash (with Flesh and Fire)",
+  "shortName": "Blood and Ash",
+  "verified": false,
+  "books": [
+    {
+      "index": 1,
+      "title": "From Blood and Ash",
+      "kind": "novel",
+      "aliases": [
+        "FBAA"
+      ]
+    },
+    {
+      "index": 2,
+      "title": "A Kingdom of Flesh and Fire",
+      "kind": "novel",
+      "aliases": [
+        "AKOFAF"
+      ]
+    },
+    {
+      "index": 3,
+      "title": "The Crown of Gilded Bones",
+      "kind": "novel",
+      "aliases": [
+        "TCOGB",
+        "CoGB"
+      ]
+    },
+    {
+      "index": 4,
+      "title": "A Shadow in the Ember",
+      "kind": "novel",
+      "aliases": [
+        "ASITE"
+      ]
+    },
+    {
+      "index": 5,
+      "title": "The War of Two Queens",
+      "kind": "novel",
+      "aliases": [
+        "TWOTQ"
+      ]
+    },
+    {
+      "index": 6,
+      "title": "A Light in the Flame",
+      "kind": "novel",
+      "aliases": [
+        "ALITF"
+      ]
+    },
+    {
+      "index": 7,
+      "title": "A Soul of Ash and Blood",
+      "kind": "novel",
+      "aliases": [
+        "ASOAAB"
+      ]
+    },
+    {
+      "index": 8,
+      "title": "A Fire in the Flesh",
+      "kind": "novel",
+      "aliases": [
+        "AFITF"
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Visions of Flesh and Blood",
+      "kind": "novella"
+    },
+    {
+      "index": 10,
+      "title": "Born of Blood and Ash",
+      "kind": "novel",
+      "aliases": [
+        "BOBAA"
+      ]
+    },
+    {
+      "index": 11,
+      "title": "The Primal of Blood and Bone",
+      "kind": "novel",
+      "aliases": [
+        "TPOBAB"
+      ]
+    },
+    {
+      "index": 12,
+      "title": "The Throne of Bone and Ash",
+      "kind": "novel"
+    }
+  ],
+  "allowlist": [
+    "Blood",
+    "Ash",
+    "Flesh",
+    "Fire",
+    "Kingdom",
+    "Crown",
+    "Gilded",
+    "Bones",
+    "Bone",
+    "Shadow",
+    "Ember",
+    "War",
+    "Queens",
+    "Queen",
+    "Light",
+    "Flame",
+    "Soul",
+    "Visions",
+    "Primal",
+    "Throne",
+    "Maiden",
+    "King",
+    "Prince",
+    "Princess",
+    "Duke",
+    "Duchess",
+    "Lord",
+    "Lady",
+    "God",
+    "Gods"
+  ],
+  "keywords": [
+    "From Blood and Ash",
+    "Blood and Ash",
+    "Flesh and Fire",
+    "Jennifer L. Armentrout",
+    "Jennifer Armentrout",
+    "Armentrout",
+    "FBAA",
+    "Penellaphe",
+    "Hawke Flynn",
+    "Masadonia",
+    "A Kingdom of Flesh and Fire",
+    "The Crown of Gilded Bones",
+    "The War of Two Queens",
+    "A Soul of Ash and Blood",
+    "The Primal of Blood and Bone",
+    "A Shadow in the Ember",
+    "A Light in the Flame",
+    "A Fire in the Flesh",
+    "Born of Blood and Ash",
+    "Throne of Bone and Ash"
+  ],
+  "terms": [
+    {
+      "term": "Penellaphe Balfour",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "aliases": [
+        "Penellaphe"
+      ]
+    },
+    {
+      "term": "Hawke Flynn",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Vikter Wardwell",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "aliases": [
+        "Vikter"
+      ]
+    },
+    {
+      "term": "Tawny Lyon",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Ian Balfour",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Duke Teerman",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "aliases": [
+        "Dorian Teerman"
+      ]
+    },
+    {
+      "term": "Duchess Teerman",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Lord Mazeen",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "aliases": [
+        "Brandole Mazeen"
+      ]
+    },
+    {
+      "term": "Kieran Contou",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Jericho",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true
+    },
+    {
+      "term": "Priestess Analia",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true
+    },
+    {
+      "term": "Lev Barron",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true
+    },
+    {
+      "term": "Casteel Da'Neer",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "aliases": [
+        "Casteel",
+        "Prince Casteel"
+      ],
+      "notes": "Solis knows of Prince Casteel, the Dark One, in book 1. That Hawke IS Casteel is an event (book 1)."
+    },
+    {
+      "term": "Malik Da'Neer",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true
+    },
+    {
+      "term": "Valyn Da'Neer",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "King Valyn"
+      ]
+    },
+    {
+      "term": "Queen Ileana",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "King Jalara",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Solis",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true
+    },
+    {
+      "term": "Masadonia",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Castle Teerman",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Atlantia",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Craven",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true
+    },
+    {
+      "term": "Descenters",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "War of Two Kings",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": true
+    },
+    {
+      "term": "Dark One",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Alastir Davenwell",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "aliases": [
+        "Alastir"
+      ],
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lord Chaney",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Jasper Contou",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Jasper",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Vonetta",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Queen Eloana",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "Eloana"
+      ],
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Shea",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Gianna",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Beckett",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Delano",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Elijah",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Spessa's End",
+      "introducedIn": 2,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "New Haven",
+      "introducedIn": 2,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "wolven",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "caseSensitive": false,
+      "notes": "Kieran being wolven is a late book-1 reveal, so the word waits for book 2."
+    },
+    {
+      "term": "Griffith Jansen",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "Commander Jansen"
+      ],
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Willa Colyns",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "Willa"
+      ],
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Kirha",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Nyktos",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "low",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them. Possibly named as a god earlier."
+    },
+    {
+      "term": "Coralena Balfour",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "Coralena"
+      ],
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Leopold Balfour",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Nektas",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Malec",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Ires",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Emil",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Perry",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lyra",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Jadis",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them. Also the Narnia witch."
+    },
+    {
+      "term": "Iliseeum",
+      "introducedIn": 3,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Saion's Cove",
+      "introducedIn": 3,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Blood Forest",
+      "introducedIn": 3,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lockswood",
+      "introducedIn": 3,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "draken",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": false,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "changeling",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": false,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "the Unseen",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Council of Elders",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Seraphena Mierel",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "aliases": [
+        "Seraphena"
+      ],
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Sera",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Kolis",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Sir Holland",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "Braylon Holland"
+      ],
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Holland",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Tavius",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Ezmeria",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "Ezra"
+      ],
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them. Ezra is also a Bible book: series pages only."
+    },
+    {
+      "term": "Calliphe",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "aliases": [
+        "Queen Calliphe",
+        "Calliaphe"
+      ],
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Eythos",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Odetta",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Aios",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Ector",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Bele",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Mycella",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lasania",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Shadowlands",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lethe",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "House of Haides",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "the Rot",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Arae",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "The Arae Penellaphe's prophecy ends this book."
+    },
+    {
+      "term": "Isbeth",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "Named by book 5; may be revealed at the end of book 3. Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Blood Queen",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Callum",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Reaver",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Millicent",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "revenant",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": false,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "viktor",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Vessa",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Duke Silvan",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Commander Forsyth",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Blaz",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Clariza",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Massene",
+      "introducedIn": 5,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Oak Ambler",
+      "introducedIn": 5,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Harbinger",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Attes",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Veses",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Sotoria",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Kyn",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Keella",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Hanan",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Saion",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Rhain",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Delfai",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Dyses",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Kayleigh",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Orphine",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Davina",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Rhahar",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Halayana",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Dalos",
+      "introducedIn": 6,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Vathi",
+      "introducedIn": 6,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Irelone",
+      "introducedIn": 6,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "shadowstone",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "caseSensitive": false,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Naill",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Pence",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lieutenant Smyth",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Evander",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Jacinta",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Ione",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Phanos",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Dametria",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Uros",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Aydun",
+      "introducedIn": 10,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Thierran",
+      "introducedIn": 10,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Embris",
+      "introducedIn": 10,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lailah",
+      "introducedIn": 10,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Helenea",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lirian",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Thorne",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "needsContext": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lady Hawley",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Lord Hawley",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Hisa Fa'Mar",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    },
+    {
+      "term": "Deminyen",
+      "introducedIn": 11,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": true,
+      "notes": "First book (in reading order) whose SuperSummary character list names them."
+    }
+  ],
+  "events": [
+    {
+      "id": "Hawke is really Prince Casteel, the Dark One",
+      "subjects": [
+        "Hawke",
+        "Hawke Flynn"
+      ],
+      "cues": [
+        "Casteel",
+        "Dark One",
+        "Da'Neer",
+        "prince",
+        "Atlantian"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Poppy falls for the Dark One",
+      "subjects": [
+        "Poppy",
+        "Penellaphe",
+        "Penellaphe Balfour"
+      ],
+      "cues": [
+        "Casteel",
+        "Dark One",
+        "Da'Neer"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Any pairing of Poppy with Casteel gives away book 1's twist."
+    },
+    {
+      "id": "Vikter dies",
+      "subjects": [
+        "Vikter",
+        "Vikter Wardwell"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Kieran is wolven",
+      "subjects": [
+        "Kieran",
+        "Kieran Contou"
+      ],
+      "cues": [
+        "wolven",
+        "wolf",
+        "shifts",
+        "shapeshifter"
+      ],
+      "happensIn": 1,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Poppy and Casteel marry",
+      "subjects": [
+        "Poppy",
+        "Penellaphe",
+        "Penellaphe Balfour",
+        "Casteel",
+        "Casteel Da'Neer"
+      ],
+      "cues": [
+        "married",
+        "marry",
+        "marries",
+        "wedding",
+        "husband",
+        "wife",
+        "Queen of Atlantia"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Lord Chaney kills Mrs. Tulis",
+      "subjects": [
+        "Mrs. Tulis"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 2,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "The truth about Shea",
+      "subjects": [
+        "Shea"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "betray*",
+        "traitor"
+      ],
+      "happensIn": 2,
+      "confidence": "low",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Alastir betrays Poppy",
+      "subjects": [
+        "Alastir",
+        "Alastir Davenwell"
+      ],
+      "cues": [
+        "betray*",
+        "traitor",
+        "Unseen",
+        "tried to kill",
+        "turns on"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Jansen is alive and a changeling",
+      "subjects": [
+        "Jansen",
+        "Griffith Jansen",
+        "Commander Jansen"
+      ],
+      "cues": [
+        "changeling",
+        "alive",
+        "Unseen"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Ian has Ascended",
+      "subjects": [
+        "Ian",
+        "Ian Balfour"
+      ],
+      "cues": [
+        "Ascended",
+        "Ascends",
+        "Ascension",
+        "vampry"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Ian's fate",
+      "subjects": [
+        "Ian",
+        "Ian Balfour"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 3,
+      "confidence": "low",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Poppy is a god descended from Nyktos",
+      "subjects": [
+        "Poppy",
+        "Penellaphe",
+        "Penellaphe Balfour"
+      ],
+      "cues": [
+        "is a god",
+        "goddess",
+        "deity",
+        "descendant",
+        "descended from",
+        "Nyktos's"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Casteel becomes king",
+      "subjects": [
+        "Casteel",
+        "Casteel Da'Neer"
+      ],
+      "cues": [
+        "King Casteel",
+        "becomes king",
+        "crowned",
+        "coronation"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Malec survived",
+      "subjects": [
+        "Malec"
+      ],
+      "cues": [
+        "alive",
+        "survived",
+        "entombed",
+        "Isbeth"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Ash is Nyktos, the Primal of Death",
+      "subjects": [
+        "Ash"
+      ],
+      "cues": [
+        "Nyktos",
+        "Primal of Death",
+        "Asher"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Sera carries the ember of life",
+      "subjects": [
+        "Sera",
+        "Seraphena",
+        "Seraphena Mierel"
+      ],
+      "cues": [
+        "ember",
+        "embers",
+        "true Primal of Life"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Kolis killed his brother Eythos",
+      "subjects": [
+        "Eythos"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "usurp*"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Tavius dies",
+      "subjects": [
+        "Tavius"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 4,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Isbeth is Poppy's mother",
+      "subjects": [
+        "Isbeth",
+        "Ileana",
+        "Queen Ileana",
+        "Blood Queen"
+      ],
+      "cues": [
+        "Poppy's mother",
+        "her mother",
+        "mother of",
+        "daughter",
+        "Ires"
+      ],
+      "happensIn": 5,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Casteel is taken by Isbeth",
+      "subjects": [
+        "Casteel",
+        "Casteel Da'Neer"
+      ],
+      "cues": [
+        "captured",
+        "captive",
+        "prisoner",
+        "taken",
+        "tortured",
+        "rescue"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Malik serves Isbeth",
+      "subjects": [
+        "Malik",
+        "Malik Da'Neer"
+      ],
+      "cues": [
+        "Isbeth",
+        "Blood Queen",
+        "betray*",
+        "loyal to"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Vikter is a viktor",
+      "subjects": [
+        "Vikter"
+      ],
+      "cues": [
+        "viktor",
+        "reborn"
+      ],
+      "happensIn": 5,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "What happens to Tawny",
+      "subjects": [
+        "Tawny",
+        "Tawny Lyon"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "stabbed",
+        "shadowstone",
+        "coma"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Kieran's bond with Poppy and Casteel",
+      "subjects": [
+        "Kieran",
+        "Kieran Contou"
+      ],
+      "cues": [
+        "Joining",
+        "throuple",
+        "lovers",
+        "bond with Poppy"
+      ],
+      "happensIn": 5,
+      "confidence": "low",
+      "wikiChecked": false
+    },
+    {
+      "id": "Vonetta becomes Crown Regent",
+      "subjects": [
+        "Vonetta"
+      ],
+      "cues": [
+        "Regent",
+        "Crown Regent"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Sotoria's soul is inside Sera",
+      "subjects": [
+        "Sotoria"
+      ],
+      "cues": [
+        "Sera",
+        "Seraphena",
+        "soul inside",
+        "her soul",
+        "Poppy"
+      ],
+      "happensIn": 6,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Holland is a Fate",
+      "subjects": [
+        "Holland",
+        "Sir Holland"
+      ],
+      "cues": [
+        "Arae",
+        "Fate",
+        "the Fates"
+      ],
+      "happensIn": 6,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Davina dies",
+      "subjects": [
+        "Davina"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 6,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Millicent is Poppy's sister",
+      "subjects": [
+        "Millicent"
+      ],
+      "cues": [
+        "sister",
+        "Poppy's sister",
+        "former Maiden",
+        "heartmate"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Ires is Poppy's father",
+      "subjects": [
+        "Ires"
+      ],
+      "cues": [
+        "father",
+        "Poppy's father",
+        "dad"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Poppy becomes a Primal",
+      "subjects": [
+        "Poppy",
+        "Penellaphe",
+        "Penellaphe Balfour"
+      ],
+      "cues": [
+        "Primal of Life and Death",
+        "Primal of Blood and Bone",
+        "becomes a Primal",
+        "Culling"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Sera Ascends",
+      "subjects": [
+        "Sera",
+        "Seraphena",
+        "Seraphena Mierel"
+      ],
+      "cues": [
+        "Ascends",
+        "Ascension",
+        "Primal of Life",
+        "Queen of the Gods"
+      ],
+      "happensIn": 8,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Ash's fate in Dalos",
+      "subjects": [
+        "Ash",
+        "Nyktos"
+      ],
+      "cues": [
+        "stasis",
+        "dies",
+        "died",
+        "entombed"
+      ],
+      "happensIn": 8,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Kolis is defeated",
+      "subjects": [
+        "Kolis"
+      ],
+      "cues": [
+        "defeated",
+        "entombed",
+        "imprisoned",
+        "dies",
+        "killed"
+      ],
+      "happensIn": 10,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Casteel and Kieran become Primals",
+      "subjects": [
+        "Casteel",
+        "Casteel Da'Neer",
+        "Kieran",
+        "Kieran Contou"
+      ],
+      "cues": [
+        "Primal of Death",
+        "Deminyen",
+        "becomes a Primal"
+      ],
+      "happensIn": 11,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Tawny comes back",
+      "subjects": [
+        "Tawny",
+        "Tawny Lyon"
+      ],
+      "cues": [
+        "resurrected",
+        "brought back",
+        "revived",
+        "alive again"
+      ],
+      "happensIn": 11,
+      "confidence": "medium",
+      "wikiChecked": false
+    }
+  ]
+}
