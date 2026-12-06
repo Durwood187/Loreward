@@ -1,0 +1,760 @@
+{
+  "$schema": "../schema.json",
+  "id": "bloodsworn",
+  "name": "The Bloodsworn Saga (The Shadow of the Gods)",
+  "shortName": "Bloodsworn Saga",
+  "verified": false,
+  "books": [
+    {
+      "index": 1,
+      "title": "The Shadow of the Gods",
+      "kind": "novel"
+    },
+    {
+      "index": 2,
+      "title": "The Hunger of the Gods",
+      "kind": "novel"
+    },
+    {
+      "index": 3,
+      "title": "The Fury of the Gods",
+      "kind": "novel"
+    }
+  ],
+  "allowlist": [
+    "Shadow",
+    "Hunger",
+    "Fury",
+    "Gods"
+  ],
+  "keywords": [
+    "Bloodsworn",
+    "Bloodsworn Saga",
+    "The Shadow of the Gods",
+    "The Hunger of the Gods",
+    "The Fury of the Gods",
+    "John Gwynne",
+    "Gwynne",
+    "Orka",
+    "Vigrið",
+    "Battle-Grim"
+  ],
+  "terms": [
+    {
+      "term": "Orka",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Varg",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Elvar",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Glornir",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Agnar",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Drekr",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Ilska",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Thorkel",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Breca",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Biórr",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Røkia",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Svik",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Torvik",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Uspa",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Vesli",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Guðvarr",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Skalk",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Einar Half-Troll",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Queen Helka",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Jarl Sigrún",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Jarl Störr",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "Named in SuperSummary's book-1 character list."
+    },
+    {
+      "term": "Snakavik",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Bloodsworn",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Battle-Grim",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Raven-Feeders",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Vigrið",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Vigrid"
+      ]
+    },
+    {
+      "term": "Lik-Rifa",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Raudskinna",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ulfrir",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "SuperSummary book-2 list."
+    },
+    {
+      "term": "Rotta",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "SuperSummary book-2 list."
+    },
+    {
+      "term": "Myrk Sharp-Claw",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "aliases": [
+        "Myrk"
+      ],
+      "notes": "SuperSummary book-2 list."
+    },
+    {
+      "term": "Skuld",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Harek",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Úlfhéðnar",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "aliases": [
+        "Ulfhednar"
+      ],
+      "notes": "Possibly named in book 1; Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Orka Skullsplitter",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Her old title surfaces in book 2."
+    },
+    {
+      "term": "Varg No-Sense",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Elvar Fire-Fist",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Broðir",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "aliases": [
+        "Brodir"
+      ]
+    },
+    {
+      "term": "Orna",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Hakon",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    }
+  ],
+  "events": [
+    {
+      "id": "Thorkel dies",
+      "subjects": [
+        "Thorkel"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Orka is Tainted",
+      "subjects": [
+        "Orka"
+      ],
+      "cues": [
+        "Tainted",
+        "wolf-god",
+        "wolf god",
+        "god-blood"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "The Bloodsworn are Tainted",
+      "subjects": [
+        "Varg",
+        "Bloodsworn"
+      ],
+      "cues": [
+        "Tainted",
+        "god-blood"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Biórr betrays the Battle-Grim",
+      "subjects": [
+        "Biórr",
+        "Biorr"
+      ],
+      "cues": [
+        "Tainted",
+        "Raven-Feeder",
+        "Ilska",
+        "betray*",
+        "traitor",
+        "Agnar"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Agnar dies",
+      "subjects": [
+        "Agnar"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Mord dies",
+      "subjects": [
+        "Mord"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 1,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Skalk turns on the Bloodsworn",
+      "subjects": [
+        "Skalk"
+      ],
+      "cues": [
+        "betray*",
+        "kidnap*",
+        "Vol",
+        "traitor"
+      ],
+      "happensIn": 1,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Glornir is Thorkel's brother",
+      "subjects": [
+        "Glornir"
+      ],
+      "cues": [
+        "brother",
+        "Thorkel"
+      ],
+      "happensIn": 1,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Lik-Rifa is freed",
+      "subjects": [
+        "Lik-Rifa"
+      ],
+      "cues": [
+        "freed",
+        "free",
+        "released",
+        "awakens",
+        "rises"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Who took Breca",
+      "subjects": [
+        "Breca"
+      ],
+      "cues": [
+        "Drekr",
+        "taken",
+        "kidnapped",
+        "Darl"
+      ],
+      "happensIn": 1,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Ulfrir is brought back",
+      "subjects": [
+        "Ulfrir"
+      ],
+      "cues": [
+        "revived",
+        "resurrect*",
+        "brought back",
+        "Battle-Grim",
+        "Elvar"
+      ],
+      "happensIn": 2,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Biórr carries Rotta's blood",
+      "subjects": [
+        "Biórr",
+        "Biorr"
+      ],
+      "cues": [
+        "Rotta",
+        "rat-god"
+      ],
+      "happensIn": 2,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Elvar leads the Battle-Grim",
+      "subjects": [
+        "Elvar"
+      ],
+      "cues": [
+        "leads",
+        "chief",
+        "leader",
+        "Fire-Fist"
+      ],
+      "happensIn": 2,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Harek's betrayal",
+      "subjects": [
+        "Harek"
+      ],
+      "cues": [
+        "betray*",
+        "Lik-Rifa"
+      ],
+      "happensIn": 2,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Vol is Glornir's wife",
+      "subjects": [
+        "Vol",
+        "Glornir"
+      ],
+      "cues": [
+        "wife",
+        "husband"
+      ],
+      "happensIn": 2,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Drekr's death",
+      "subjects": [
+        "Drekr"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Orka finds Breca",
+      "subjects": [
+        "Orka",
+        "Breca"
+      ],
+      "cues": [
+        "reunited",
+        "rescues",
+        "finds Breca",
+        "saves Breca"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Broðir's betrayal",
+      "subjects": [
+        "Broðir",
+        "Brodir",
+        "Elvar"
+      ],
+      "cues": [
+        "assassinat*",
+        "exile*",
+        "brother"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Guðvarr's betrayal",
+      "subjects": [
+        "Guðvarr",
+        "Gudvarr"
+      ],
+      "cues": [
+        "betray*",
+        "Lik-Rifa",
+        "Helka"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Helka's downfall",
+      "subjects": [
+        "Helka",
+        "Queen Helka",
+        "Hakon"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "downfall",
+        "defeated"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Orna's resurrection",
+      "subjects": [
+        "Orna"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "resurrect*",
+        "eagle-god"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "The final battle at Snakavik",
+      "subjects": [
+        "Snakavik",
+        "Lik-Rifa"
+      ],
+      "cues": [
+        "final battle",
+        "defeated",
+        "dies",
+        "killed"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    }
+  ]
+}
