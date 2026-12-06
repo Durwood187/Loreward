@@ -1,0 +1,1965 @@
+{
+  "$schema": "../schema.json",
+  "id": "wheel-of-time",
+  "name": "The Wheel of Time",
+  "shortName": "Wheel of Time",
+  "verified": false,
+  "books": [
+    {
+      "index": 1,
+      "title": "The Eye of the World",
+      "kind": "novel"
+    },
+    {
+      "index": 2,
+      "title": "The Great Hunt",
+      "kind": "novel"
+    },
+    {
+      "index": 3,
+      "title": "The Dragon Reborn",
+      "kind": "novel"
+    },
+    {
+      "index": 4,
+      "title": "The Shadow Rising",
+      "kind": "novel"
+    },
+    {
+      "index": 5,
+      "title": "The Fires of Heaven",
+      "kind": "novel"
+    },
+    {
+      "index": 6,
+      "title": "Lord of Chaos",
+      "kind": "novel"
+    },
+    {
+      "index": 7,
+      "title": "A Crown of Swords",
+      "kind": "novel"
+    },
+    {
+      "index": 8,
+      "title": "The Path of Daggers",
+      "kind": "novel"
+    },
+    {
+      "index": 9,
+      "title": "Winter's Heart",
+      "kind": "novel"
+    },
+    {
+      "index": 10,
+      "title": "Crossroads of Twilight",
+      "kind": "novel"
+    },
+    {
+      "index": 11,
+      "title": "Knife of Dreams",
+      "kind": "novel"
+    },
+    {
+      "index": 12,
+      "title": "The Gathering Storm",
+      "kind": "novel"
+    },
+    {
+      "index": 13,
+      "title": "Towers of Midnight",
+      "kind": "novel"
+    },
+    {
+      "index": 14,
+      "title": "A Memory of Light",
+      "kind": "novel"
+    }
+  ],
+  "allowlist": [
+    "Eye",
+    "World",
+    "Great",
+    "Hunt",
+    "Dragon",
+    "Reborn",
+    "Shadow",
+    "Rising",
+    "Fires",
+    "Heaven",
+    "Lord",
+    "Chaos",
+    "Crown",
+    "Swords",
+    "Path",
+    "Daggers",
+    "Winter",
+    "Heart",
+    "Crossroads",
+    "Twilight",
+    "Knife",
+    "Dreams",
+    "Gathering",
+    "Storm",
+    "Towers",
+    "Midnight",
+    "Memory",
+    "Light",
+    "Wheel",
+    "Time",
+    "Amyrlin",
+    "Dragon Reborn"
+  ],
+  "keywords": [
+    "Wheel of Time",
+    "Robert Jordan",
+    "WoT",
+    "Rand al'Thor",
+    "Emond's Field",
+    "Aes Sedai",
+    "Two Rivers",
+    "Moiraine",
+    "Nynaeve",
+    "The Eye of the World",
+    "The Great Hunt",
+    "The Dragon Reborn",
+    "The Shadow Rising",
+    "The Fires of Heaven",
+    "Lord of Chaos",
+    "A Crown of Swords",
+    "The Path of Daggers",
+    "Winter's Heart",
+    "Crossroads of Twilight",
+    "Knife of Dreams",
+    "The Gathering Storm",
+    "Towers of Midnight",
+    "A Memory of Light",
+    "r/WoT"
+  ],
+  "terms": [
+    {
+      "term": "Rand al'Thor",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Mat Cauthon",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Matrim Cauthon"
+      ]
+    },
+    {
+      "term": "Perrin Aybara",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Egwene al'Vere",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Nynaeve al'Meara",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Moiraine Damodred",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Moiraine"
+      ]
+    },
+    {
+      "term": "Lan Mandragoran",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "al'Lan Mandragoran"
+      ]
+    },
+    {
+      "term": "Thom Merrilin",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Emond's Field",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Aes Sedai",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Myrddraal",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Trolloc",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ba'alzamon",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Padan Fain",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Shadar Logoth",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Loial",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Elayne Trakand",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Min Farshaw",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Elyas Machera",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lews Therin",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "ta'veren",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Shayol Ghul",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Horn of Valere",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Verin Mathwin",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Verin"
+      ]
+    },
+    {
+      "term": "Siuan Sanche",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Siuan"
+      ]
+    },
+    {
+      "term": "Liandrin",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ingtar",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Appears at the very end of book 1; placed at 2 to be safe."
+    },
+    {
+      "term": "Hurin",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Selene",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Seanchan",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "damane",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "sul'dam",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Egeanin",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Bayle Domon",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Falme",
+      "introducedIn": 2,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Cairhien",
+      "introducedIn": 2,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Artur Hawkwing",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Black Ajah",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Birgitte",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Uno",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Mazrim Taim",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Gareth Bryne",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Masema",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Faile",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Zarine Bashere"
+      ]
+    },
+    {
+      "term": "Callandor",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Stone of Tear",
+      "introducedIn": 3,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Tear",
+      "introducedIn": 3,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true,
+      "notes": "Common word: series pages only."
+    },
+    {
+      "term": "Juilin Sandar",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Gaul",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Aviendha",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Rhuarc",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Be'lal",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "balefire",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": false
+    },
+    {
+      "term": "Tel'aran'rhiod",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Berelain",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Rhuidean",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Moghedien",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Asmodean",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Couladin",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sevanna",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Shaido",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Tanchico",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Aelfinn",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Eelfinn",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Tower of Ghenjei",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Wise Ones",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Amys",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Bair",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Melaine",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Car'a'carn",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Slayer",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Isam",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Tallanvor",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ashandarei",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Rahvin",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Graendal",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Salidar",
+      "introducedIn": 5,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sorilea",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Windfinder",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Sammael",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Band of the Red Hand",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Asha'man",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Black Tower",
+      "introducedIn": 6,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Dumai's Wells",
+      "introducedIn": 6,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Halima",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Aran'gar",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Osan'gar",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Romanda",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lelaine",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Demandred",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Mesaana",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Cadsuane",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ebou Dar",
+      "introducedIn": 7,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Tylin",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Bowl of the Winds",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "gholam",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "caseSensitive": false
+    },
+    {
+      "term": "the Kin",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Moridin",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Semirhage",
+      "introducedIn": 9,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Tuon",
+      "introducedIn": 9,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Choedan Kal",
+      "introducedIn": 9,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Cyndane",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Fortuona",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Ituralde",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Mah'alleinir",
+      "introducedIn": 13,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "M'Hael",
+      "introducedIn": 13,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Androl",
+      "introducedIn": 13,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Pevara",
+      "introducedIn": 13,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Hessalam",
+      "introducedIn": 13,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Bao the Wyld",
+      "introducedIn": 14,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "Rand is the Dragon Reborn",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "Dragon Reborn",
+        "is the Dragon",
+        "can channel",
+        "channels"
+      ],
+      "happensIn": 1,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Moiraine knows who Rand is",
+      "subjects": [
+        "Moiraine"
+      ],
+      "cues": [
+        "Dragon Reborn"
+      ],
+      "happensIn": 1,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Ingtar is a Darkfriend",
+      "subjects": [
+        "Ingtar"
+      ],
+      "cues": [
+        "Darkfriend",
+        "betray*",
+        "traitor",
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 2,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Mat blows the Horn",
+      "subjects": [
+        "Mat",
+        "Mat Cauthon",
+        "Matrim"
+      ],
+      "cues": [
+        "Horn of Valere",
+        "blew the Horn",
+        "blows the Horn",
+        "Hornsounder"
+      ],
+      "happensIn": 2,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Egwene is made a damane",
+      "subjects": [
+        "Egwene",
+        "Egwene al'Vere"
+      ],
+      "cues": [
+        "damane",
+        "a'dam",
+        "collared",
+        "sul'dam"
+      ],
+      "happensIn": 2,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Liandrin is Black Ajah",
+      "subjects": [
+        "Liandrin"
+      ],
+      "cues": [
+        "Black Ajah",
+        "Darkfriend"
+      ],
+      "happensIn": 2,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rand is proclaimed the Dragon at Falme",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "Falme",
+        "proclaimed",
+        "banner"
+      ],
+      "happensIn": 2,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Selene is Lanfear",
+      "subjects": [
+        "Selene"
+      ],
+      "cues": [
+        "Lanfear",
+        "Forsaken"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Ba'alzamon is Ishamael",
+      "subjects": [
+        "Ba'alzamon"
+      ],
+      "cues": [
+        "Ishamael"
+      ],
+      "happensIn": 3,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rand takes Callandor",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "Callandor",
+        "Stone of Tear"
+      ],
+      "happensIn": 3,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Be'lal dies",
+      "subjects": [
+        "Be'lal"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "balefire"
+      ],
+      "happensIn": 3,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Siuan is deposed",
+      "subjects": [
+        "Siuan",
+        "Siuan Sanche"
+      ],
+      "cues": [
+        "deposed",
+        "stilled",
+        "Elaida"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Elaida becomes Amyrlin",
+      "subjects": [
+        "Elaida"
+      ],
+      "cues": [
+        "Amyrlin",
+        "coup",
+        "deposed"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Mat's answers and the Eelfinn",
+      "subjects": [
+        "Mat",
+        "Mat Cauthon",
+        "Matrim"
+      ],
+      "cues": [
+        "Eelfinn",
+        "Aelfinn",
+        "hanged",
+        "ashandarei",
+        "Daughter of the Nine Moons"
+      ],
+      "happensIn": 4,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Perrin marries Faile",
+      "subjects": [
+        "Perrin",
+        "Perrin Aybara",
+        "Faile"
+      ],
+      "cues": [
+        "married",
+        "marries",
+        "wedding",
+        "wife",
+        "husband"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rand learns the Aiel's past",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "Rhuidean",
+        "glass columns",
+        "Car'a'carn"
+      ],
+      "happensIn": 4,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Moiraine and Lanfear go through the doorway",
+      "subjects": [
+        "Moiraine",
+        "Lanfear"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "doorway",
+        "ter'angreal",
+        "Eelfinn",
+        "gone"
+      ],
+      "happensIn": 5,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Asmodean dies",
+      "subjects": [
+        "Asmodean"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 5,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rahvin dies",
+      "subjects": [
+        "Rahvin"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "balefire"
+      ],
+      "happensIn": 5,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Couladin dies",
+      "subjects": [
+        "Couladin"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 5,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Morgase's fate",
+      "subjects": [
+        "Morgase"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "escape*",
+        "Whitecloaks",
+        "Tallanvor"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Egwene is raised Amyrlin",
+      "subjects": [
+        "Egwene",
+        "Egwene al'Vere"
+      ],
+      "cues": [
+        "Amyrlin",
+        "raised",
+        "Salidar"
+      ],
+      "happensIn": 6,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rand is kidnapped by the Tower",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "kidnapped",
+        "box",
+        "Dumai's Wells",
+        "captive"
+      ],
+      "happensIn": 6,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Halima is Aran'gar",
+      "subjects": [
+        "Halima"
+      ],
+      "cues": [
+        "Aran'gar",
+        "Forsaken",
+        "Balthamel"
+      ],
+      "happensIn": 6,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Nynaeve heals stilling",
+      "subjects": [
+        "Nynaeve",
+        "Siuan",
+        "Leane",
+        "Logain"
+      ],
+      "cues": [
+        "healed stilling",
+        "Healed",
+        "stilling healed"
+      ],
+      "happensIn": 6,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Sammael dies",
+      "subjects": [
+        "Sammael"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "Shadar Logoth",
+        "Mashadar"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "The Seanchan take Ebou Dar",
+      "subjects": [
+        "Ebou Dar",
+        "Seanchan"
+      ],
+      "cues": [
+        "conquer*",
+        "invade*",
+        "taken",
+        "fall of"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Lan and Nynaeve marry",
+      "subjects": [
+        "Lan",
+        "Nynaeve"
+      ],
+      "cues": [
+        "married",
+        "marry",
+        "wedding",
+        "wife",
+        "husband"
+      ],
+      "happensIn": 9,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "id": "Faile is taken by the Shaido",
+      "subjects": [
+        "Faile"
+      ],
+      "cues": [
+        "captured",
+        "taken",
+        "gai'shain",
+        "Shaido",
+        "rescue"
+      ],
+      "happensIn": 8,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Saidin is cleansed",
+      "subjects": [
+        "saidin",
+        "Rand",
+        "Nynaeve"
+      ],
+      "cues": [
+        "cleansed",
+        "cleansing",
+        "taint removed",
+        "Shadar Logoth"
+      ],
+      "happensIn": 9,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rand is bonded by three women",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "bonded",
+        "bond",
+        "three women"
+      ],
+      "happensIn": 9,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Mat takes Tuon",
+      "subjects": [
+        "Mat",
+        "Mat Cauthon",
+        "Matrim"
+      ],
+      "cues": [
+        "Tuon",
+        "kidnap*",
+        "Daughter of the Nine Moons"
+      ],
+      "happensIn": 9,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Moridin is Ishamael",
+      "subjects": [
+        "Moridin"
+      ],
+      "cues": [
+        "Ishamael",
+        "Elan Morin"
+      ],
+      "happensIn": 9,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Egwene is captured",
+      "subjects": [
+        "Egwene",
+        "Egwene al'Vere"
+      ],
+      "cues": [
+        "captured",
+        "prisoner",
+        "White Tower",
+        "Novice"
+      ],
+      "happensIn": 10,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Mat and Tuon marry",
+      "subjects": [
+        "Mat",
+        "Mat Cauthon",
+        "Matrim",
+        "Tuon"
+      ],
+      "cues": [
+        "married",
+        "marry",
+        "wife",
+        "husband",
+        "Empress"
+      ],
+      "happensIn": 11,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rand loses his hand",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "hand",
+        "Semirhage",
+        "one-handed"
+      ],
+      "happensIn": 11,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Elayne becomes queen",
+      "subjects": [
+        "Elayne",
+        "Elayne Trakand"
+      ],
+      "cues": [
+        "Queen of Andor",
+        "crowned",
+        "takes the throne"
+      ],
+      "happensIn": 11,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Faile is rescued",
+      "subjects": [
+        "Faile"
+      ],
+      "cues": [
+        "rescued",
+        "Malden"
+      ],
+      "happensIn": 11,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Cyndane is Lanfear",
+      "subjects": [
+        "Cyndane"
+      ],
+      "cues": [
+        "Lanfear",
+        "Mierin"
+      ],
+      "happensIn": 11,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Verin's secret",
+      "subjects": [
+        "Verin"
+      ],
+      "cues": [
+        "Black Ajah",
+        "poison",
+        "Darkfriend",
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 12,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Rand on Dragonmount",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor"
+      ],
+      "cues": [
+        "Dragonmount",
+        "Veins of Gold",
+        "laughed",
+        "Tam"
+      ],
+      "happensIn": 12,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Semirhage dies",
+      "subjects": [
+        "Semirhage"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "balefire"
+      ],
+      "happensIn": 12,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Graendal and Natrin's Barrow",
+      "subjects": [
+        "Graendal",
+        "Natrin's Barrow"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "balefire"
+      ],
+      "happensIn": 12,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Egwene reunites the Tower",
+      "subjects": [
+        "Egwene",
+        "Egwene al'Vere"
+      ],
+      "cues": [
+        "Amyrlin",
+        "reunite*",
+        "Elaida captured"
+      ],
+      "happensIn": 12,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Mat rescues Moiraine",
+      "subjects": [
+        "Mat",
+        "Mat Cauthon",
+        "Matrim",
+        "Moiraine"
+      ],
+      "cues": [
+        "rescue*",
+        "Tower of Ghenjei",
+        "eye",
+        "alive",
+        "returns"
+      ],
+      "happensIn": 13,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Perrin forges his hammer",
+      "subjects": [
+        "Perrin"
+      ],
+      "cues": [
+        "Mah'alleinir",
+        "forged"
+      ],
+      "happensIn": 13,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Egwene and Gawyn marry",
+      "subjects": [
+        "Egwene",
+        "Egwene al'Vere",
+        "Gawyn"
+      ],
+      "cues": [
+        "married",
+        "marry",
+        "wife",
+        "husband",
+        "Warder"
+      ],
+      "happensIn": 13,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Galad duels Valda",
+      "subjects": [
+        "Galad",
+        "Valda"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "duel"
+      ],
+      "happensIn": 13,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Taim becomes M'Hael",
+      "subjects": [
+        "Taim",
+        "Mazrim Taim"
+      ],
+      "cues": [
+        "M'Hael",
+        "Forsaken",
+        "Darkfriend"
+      ],
+      "happensIn": 13,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Who dies in the Last Battle",
+      "subjects": [
+        "Egwene",
+        "Egwene al'Vere",
+        "Gawyn",
+        "Siuan",
+        "Bryne",
+        "Gareth Bryne",
+        "Bashere",
+        "Hopper"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 14,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "How the Last Battle ends",
+      "subjects": [
+        "Rand",
+        "Rand al'Thor",
+        "Dark One",
+        "Moridin",
+        "Shai'tan"
+      ],
+      "cues": [
+        "sealed",
+        "Bore",
+        "swapped",
+        "body",
+        "lights his pipe",
+        "survives",
+        "dies"
+      ],
+      "happensIn": 14,
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "id": "Lanfear and Slayer fall",
+      "subjects": [
+        "Lanfear",
+        "Slayer",
+        "Isam",
+        "Luc"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 14,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Padan Fain's end",
+      "subjects": [
+        "Padan Fain",
+        "Fain",
+        "Mordeth",
+        "Shaisam"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 14,
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "id": "Demandred's return",
+      "subjects": [
+        "Demandred"
+      ],
+      "cues": [
+        "Bao",
+        "Sharan",
+        "duel",
+        "Lan",
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 14,
+      "confidence": "medium",
+      "wikiChecked": false
+    }
+  ]
+}
