@@ -1,0 +1,1624 @@
+{
+  "$schema": "../schema.json",
+  "id": "dresden-files",
+  "name": "The Dresden Files",
+  "shortName": "Dresden Files",
+  "verified": false,
+  "books": [
+    {
+      "index": 1,
+      "title": "Storm Front",
+      "kind": "novel"
+    },
+    {
+      "index": 2,
+      "title": "Fool Moon",
+      "kind": "novel"
+    },
+    {
+      "index": 3,
+      "title": "Grave Peril",
+      "kind": "novel"
+    },
+    {
+      "index": 4,
+      "title": "Summer Knight",
+      "kind": "novel"
+    },
+    {
+      "index": 5,
+      "title": "Death Masks",
+      "kind": "novel"
+    },
+    {
+      "index": 6,
+      "title": "Blood Rites",
+      "kind": "novel"
+    },
+    {
+      "index": 7,
+      "title": "Dead Beat",
+      "kind": "novel"
+    },
+    {
+      "index": 8,
+      "title": "Proven Guilty",
+      "kind": "novel"
+    },
+    {
+      "index": 9,
+      "title": "White Night",
+      "kind": "novel"
+    },
+    {
+      "index": 10,
+      "title": "Small Favor",
+      "kind": "novel"
+    },
+    {
+      "index": 11,
+      "title": "Turn Coat",
+      "kind": "novel"
+    },
+    {
+      "index": 12,
+      "title": "Changes",
+      "kind": "novel"
+    },
+    {
+      "index": 13,
+      "title": "Ghost Story",
+      "kind": "novel"
+    },
+    {
+      "index": 14,
+      "title": "Cold Days",
+      "kind": "novel"
+    },
+    {
+      "index": 15,
+      "title": "Skin Game",
+      "kind": "novel"
+    },
+    {
+      "index": 16,
+      "title": "Peace Talks",
+      "kind": "novel"
+    },
+    {
+      "index": 17,
+      "title": "Battle Ground",
+      "kind": "novel"
+    },
+    {
+      "index": 18,
+      "title": "Twelve Months",
+      "kind": "novel"
+    }
+  ],
+  "allowlist": [
+    "Storm",
+    "Front",
+    "Fool",
+    "Moon",
+    "Grave",
+    "Peril",
+    "Summer",
+    "Knight",
+    "Death",
+    "Masks",
+    "Blood",
+    "Rites",
+    "Dead",
+    "Beat",
+    "Proven",
+    "Guilty",
+    "White",
+    "Night",
+    "Small",
+    "Favor",
+    "Turn",
+    "Coat",
+    "Changes",
+    "Ghost",
+    "Story",
+    "Cold",
+    "Days",
+    "Skin",
+    "Game",
+    "Peace",
+    "Talks",
+    "Battle",
+    "Ground",
+    "Twelve",
+    "Months"
+  ],
+  "keywords": [
+    "Dresden Files",
+    "The Dresden Files",
+    "Harry Dresden",
+    "Jim Butcher",
+    "Storm Front",
+    "Fool Moon",
+    "Grave Peril",
+    "Summer Knight",
+    "Death Masks",
+    "Blood Rites",
+    "Dead Beat",
+    "Proven Guilty",
+    "White Night",
+    "Small Favor",
+    "Turn Coat",
+    "Ghost Story",
+    "Cold Days",
+    "Skin Game",
+    "Peace Talks",
+    "Battle Ground",
+    "Twelve Months",
+    "r/dresdenfiles",
+    "Karrin Murphy"
+  ],
+  "terms": [
+    {
+      "term": "Harry Dresden",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Karrin Murphy",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Susan Rodriguez",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Johnny Marcone",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Gentleman Johnnie Marcone"
+      ]
+    },
+    {
+      "term": "White Council",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "McAnally's",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Special Investigations",
+      "introducedIn": 1,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Nevernever",
+      "introducedIn": 1,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Toot-toot",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Bianca",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Tera West",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Harley MacFinn",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "loup-garou",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "hexenwulf",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Billy Borden",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "aliases": [
+        "William Borden"
+      ]
+    },
+    {
+      "term": "the Alphas",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Michael Carpenter",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Michael",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Common name: series pages only."
+    },
+    {
+      "term": "Charity Carpenter",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Thomas Raith",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Leanansidhe",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lea",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Mavra",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Knights of the Cross",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Amoracchius",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Mortimer Lindquist",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Justine",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Red Court",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ebenezar McCoy",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Ebenezar"
+      ]
+    },
+    {
+      "term": "Mab",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Titania",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Aurora",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Maeve",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Elaine Mallory",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Senior Council",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Gatekeeper",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Listens-to-Wind",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Winter Knight",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Summer Lady",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Winter Lady",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Shiro",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Sanya",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Nicodemus Archleone",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Nicodemus",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Denarians",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ursiel",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Fidelacchius",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Esperacchius",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lasciel",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Kincaid",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "the Archive",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Anna Valmont",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Deirdre",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Duke Ortega",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lara Raith",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lara",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Lord Raith",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Madrigal Raith",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Mouse",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Inari",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "White Court",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Waldo Butters",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Butters"
+      ]
+    },
+    {
+      "term": "Kemmler",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Cowl",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Corpsetaker",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Grevane",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sue the T. rex",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lash",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Anastasia Luccio",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Luccio"
+      ]
+    },
+    {
+      "term": "Carlos Ramirez",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Ramirez",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Arctis Tor",
+      "introducedIn": 8,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Eldest Gruff",
+      "introducedIn": 8,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Vittorio Malvora",
+      "introducedIn": 9,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Madeline Raith",
+      "introducedIn": 9,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ancient Mai",
+      "introducedIn": 9,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Anduriel",
+      "introducedIn": 10,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Tessa",
+      "introducedIn": 10,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Rosanna",
+      "introducedIn": 10,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Unseelie Accords",
+      "introducedIn": 10,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Demonreach",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "naagloshii",
+      "introducedIn": 11,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Shagnasty",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Binder",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Black Council",
+      "introducedIn": 11,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Peabody",
+      "introducedIn": 11,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Maggie Dresden",
+      "introducedIn": 12,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Duchess Arianna",
+      "introducedIn": 12,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Red King",
+      "introducedIn": 12,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Chichen Itza",
+      "introducedIn": 12,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Fomor",
+      "introducedIn": 12,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sir Stuart",
+      "introducedIn": 13,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Fitz",
+      "introducedIn": 13,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Aristedes",
+      "introducedIn": 13,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ragged Lady",
+      "introducedIn": 13,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sarissa",
+      "introducedIn": 14,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Kringle",
+      "introducedIn": 14,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Mother Winter",
+      "introducedIn": 14,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Nemesis",
+      "introducedIn": 14,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Vadderung",
+      "introducedIn": 14,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Goodman Grey",
+      "introducedIn": 15,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hannah Ascher",
+      "introducedIn": 15,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Jordan",
+      "introducedIn": 15,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Ethniu",
+      "introducedIn": 16,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Last Titan",
+      "introducedIn": 16,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Freydis",
+      "introducedIn": 16,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Gard",
+      "introducedIn": 16,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "caseSensitive": true
+    },
+    {
+      "term": "Cristos",
+      "introducedIn": 16,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    }
+  ],
+  "events": [
+    {
+      "id": "Susan is turned",
+      "subjects": [
+        "Susan",
+        "Susan Rodriguez"
+      ],
+      "cues": [
+        "turned",
+        "half-vampire",
+        "Red Court",
+        "Bianca"
+      ],
+      "happensIn": 3,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Bianca dies",
+      "subjects": [
+        "Bianca"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 3,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry becomes the Winter Knight",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden"
+      ],
+      "cues": [
+        "Winter Knight",
+        "Mab's Knight"
+      ],
+      "happensIn": 12,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Thomas is Harry's half-brother",
+      "subjects": [
+        "Thomas",
+        "Thomas Raith"
+      ],
+      "cues": [
+        "brother",
+        "half-brother",
+        "Margaret LeFay"
+      ],
+      "happensIn": 6,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry picks up Lasciel's coin",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden"
+      ],
+      "cues": [
+        "Lasciel",
+        "coin",
+        "Denarius",
+        "Lash"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Lash's fate",
+      "subjects": [
+        "Lash",
+        "Lasciel"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "sacrifice*"
+      ],
+      "happensIn": 9,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Molly becomes Harry's apprentice",
+      "subjects": [
+        "Molly",
+        "Molly Carpenter"
+      ],
+      "cues": [
+        "apprentice",
+        "Doom of Damocles",
+        "warlock"
+      ],
+      "happensIn": 8,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry becomes a Warden",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden"
+      ],
+      "cues": [
+        "Warden",
+        "grey cloak",
+        "gray cloak"
+      ],
+      "happensIn": 8,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Michael is badly hurt",
+      "subjects": [
+        "Michael",
+        "Michael Carpenter"
+      ],
+      "cues": [
+        "shot",
+        "retire*",
+        "wounded",
+        "cane",
+        "hurt"
+      ],
+      "happensIn": 10,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Murphy takes up Fidelacchius",
+      "subjects": [
+        "Murphy",
+        "Karrin Murphy"
+      ],
+      "cues": [
+        "Fidelacchius",
+        "sword",
+        "Knight"
+      ],
+      "happensIn": 10,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Morgan's fate",
+      "subjects": [
+        "Morgan",
+        "Donald Morgan"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "framed",
+        "innocent"
+      ],
+      "happensIn": 11,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Peabody is the traitor",
+      "subjects": [
+        "Peabody"
+      ],
+      "cues": [
+        "traitor",
+        "Black Council",
+        "mind control",
+        "killer"
+      ],
+      "happensIn": 11,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry has a daughter",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden",
+        "Susan"
+      ],
+      "cues": [
+        "daughter",
+        "Maggie"
+      ],
+      "happensIn": 12,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Susan dies",
+      "subjects": [
+        "Susan",
+        "Susan Rodriguez"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 12,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "The Red Court falls",
+      "subjects": [
+        "Red Court",
+        "Red King"
+      ],
+      "cues": [
+        "destroyed",
+        "wiped out",
+        "bloodline curse",
+        "Chichen Itza"
+      ],
+      "happensIn": 12,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry is shot",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden"
+      ],
+      "cues": [
+        "shot",
+        "ghost",
+        "Kincaid"
+      ],
+      "happensIn": 12,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Martin betrays them",
+      "subjects": [
+        "Martin"
+      ],
+      "cues": [
+        "traitor",
+        "betray*",
+        "Red Court",
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 12,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry as a ghost",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden"
+      ],
+      "cues": [
+        "ghost",
+        "spirit",
+        "Captain Murphy"
+      ],
+      "happensIn": 13,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Molly becomes the Ragged Lady",
+      "subjects": [
+        "Molly",
+        "Molly Carpenter"
+      ],
+      "cues": [
+        "Ragged Lady",
+        "Winter Lady",
+        "Mab"
+      ],
+      "happensIn": 13,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Maeve dies",
+      "subjects": [
+        "Maeve"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 14,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Lily dies",
+      "subjects": [
+        "Lily",
+        "Summer Lady"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 14,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Molly is the new Winter Lady",
+      "subjects": [
+        "Molly",
+        "Molly Carpenter"
+      ],
+      "cues": [
+        "Winter Lady",
+        "mantle"
+      ],
+      "happensIn": 14,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Who Kringle really is",
+      "subjects": [
+        "Kringle",
+        "Vadderung"
+      ],
+      "cues": [
+        "Odin",
+        "Santa",
+        "Wild Hunt"
+      ],
+      "happensIn": 14,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "The Underworld heist",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden",
+        "Nicodemus"
+      ],
+      "cues": [
+        "Hades",
+        "Holy Grail",
+        "Grail",
+        "heist"
+      ],
+      "happensIn": 15,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Deirdre dies",
+      "subjects": [
+        "Deirdre"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 15,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Butters becomes a Knight",
+      "subjects": [
+        "Butters",
+        "Waldo Butters"
+      ],
+      "cues": [
+        "Knight",
+        "Fidelacchius",
+        "lightsaber"
+      ],
+      "happensIn": 15,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry and Murphy get together",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden",
+        "Murphy",
+        "Karrin"
+      ],
+      "cues": [
+        "kissed",
+        "together",
+        "relationship",
+        "dating"
+      ],
+      "happensIn": 15,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Thomas attacks the Svartalves",
+      "subjects": [
+        "Thomas",
+        "Thomas Raith"
+      ],
+      "cues": [
+        "Etri",
+        "Svartalves",
+        "attack*",
+        "arrested"
+      ],
+      "happensIn": 16,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Ethniu attacks Chicago",
+      "subjects": [
+        "Ethniu",
+        "Last Titan"
+      ],
+      "cues": [
+        "Chicago",
+        "attack",
+        "invasion",
+        "Battle Ground"
+      ],
+      "happensIn": 16,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Murphy dies",
+      "subjects": [
+        "Murphy",
+        "Karrin Murphy",
+        "Karrin"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed"
+      ],
+      "happensIn": 17,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "How the battle for Chicago ends",
+      "subjects": [
+        "Ethniu",
+        "Lara",
+        "Rudolph"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "defeated",
+        "captured"
+      ],
+      "happensIn": 17,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry's betrothal",
+      "subjects": [
+        "Harry",
+        "Harry Dresden",
+        "Dresden",
+        "Lara",
+        "Lara Raith"
+      ],
+      "cues": [
+        "betrothal",
+        "betrothed",
+        "engaged",
+        "engagement",
+        "marry"
+      ],
+      "happensIn": 18,
+      "confidence": "low",
+      "wikiChecked": false,
+      "notes": "From the Twelve Months blurb; the details are unknown.",
+      "needsContext": true
+    }
+  ]
+}
