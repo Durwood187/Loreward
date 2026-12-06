@@ -458,7 +458,8 @@
       "caseSensitive": true,
       "confidence": "medium",
       "wikiChecked": true,
-      "notes": "'the Citizen' kept case-sensitive (capital C)."
+      "notes": "'the Citizen' kept case-sensitive (capital C).",
+      "needsContext": true
     },
     {
       "term": "Siege of Fadrex City",
