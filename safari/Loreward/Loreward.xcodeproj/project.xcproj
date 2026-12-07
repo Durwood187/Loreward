@@ -63,6 +63,7 @@
             { "path": "Style.css", "target-membership": [ "Loreward/resources" ] },
           ],
         },
+        { "path": "<PROJECT>/Loreward.storekit" },
       ],
     }, {
       "kind": "group",
