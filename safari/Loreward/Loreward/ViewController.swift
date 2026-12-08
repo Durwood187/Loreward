@@ -35,9 +35,14 @@ class ViewController: UIViewController, WKNavigationDelegate, WKScriptMessageHan
         // Purchases can finish outside the app (Ask to Buy, another device, refunds).
         updates = Task { [weak self] in
             for await result in Transaction.updates {
-                if case .verified(let transaction) = result { await transaction.finish() }
+                await result.unsafePayloadValue.finish()  // finish verified or not, so nothing stays stuck
                 await self?.refresh()
             }
+        }
+
+        // Re-check Pro whenever the app comes back to the screen, not only at launch.
+        NotificationCenter.default.addObserver(forName: UIApplication.willEnterForegroundNotification, object: nil, queue: .main) { [weak self] _ in
+            Task { await self?.refresh() }
         }
     }
 
@@ -67,30 +72,46 @@ class ViewController: UIViewController, WKNavigationDelegate, WKScriptMessageHan
     // MARK: - Pro
 
     private func buy() async {
+        show(note: "Opening the App Store…")
+        if product == nil { product = try? await Product.products(for: [proProductID]).first }
         guard let product else { show(note: "The App Store isn't reachable right now. Try again in a moment."); return }
         do {
             switch try await product.purchase() {
             case .success(let result):
-                if case .verified(let transaction) = result { await transaction.finish() }
-                await refresh()
+                switch result {
+                case .verified(let transaction):
+                    await transaction.finish()
+                    await refresh()
+                case .unverified(let transaction, let error):
+                    await transaction.finish()
+                    await refresh(note: "The purchase couldn't be verified (\(error.localizedDescription)). Tap Restore purchase, or try again.")
+                }
             case .pending:
                 show(note: "Waiting for approval. Pro unlocks as soon as it's approved.")
-            default:
-                break  // cancelled
+            case .userCancelled:
+                show(note: "Purchase cancelled.")
+            @unknown default:
+                show(note: "The purchase didn't finish. Please try again.")
             }
         } catch {
-            show(note: "The purchase didn't go through. Please try again.")
+            show(note: "The purchase didn't go through (\(error.localizedDescription)). Please try again.")
         }
     }
 
     /// Re-checks Pro, records it for the extension, and updates the page.
     private func refresh(note: String? = nil) async {
         var pro = false
+        var problem: String?
         for await result in Transaction.currentEntitlements {
-            if case .verified(let t) = result, t.productID == proProductID, t.revocationDate == nil { pro = true }
+            switch result {
+            case .verified(let t):
+                if t.productID == proProductID, t.revocationDate == nil { pro = true }
+            case .unverified(let t, let error):
+                if t.productID == proProductID { problem = "Your purchase is on file but couldn't be verified (\(error.localizedDescription))." }
+            }
         }
         UserDefaults(suiteName: appGroupID)?.set(pro, forKey: "isPro")
-        show(pro: pro, note: note)
+        show(pro: pro, note: note ?? (pro ? nil : problem))
     }
 
     private func show(pro: Bool? = nil, note: String? = nil) {
