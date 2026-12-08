@@ -17,6 +17,7 @@ const savedEl = $('saved');
 let settings: Settings;
 
 if (IS_SAFARI_BUILD) {
+  $('allow-note').hidden = false;
   $('change-hint').textContent = 'You can change this any time from Loreward in Safari.';
   $('step3-title').textContent = 'Find it in Safari';
   $('step3-body').textContent =

@@ -63,21 +63,42 @@ async function save(patch: Partial<Settings>) {
   setTimeout(refreshSite, 250);
 }
 
-async function sendToTab<T>(msg: Request): Promise<T | null> {
-  const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-  if (tab?.id === undefined) return null;
-  try {
-    return (await chrome.tabs.sendMessage(tab.id, msg)) as T;
-  } catch {
-    return null; // no content script here: not a supported site
+async function activeTabId(): Promise<number | undefined> {
+  // Safari on iPhone doesn't always report a "current window" to the popup; fall back to the last focused one.
+  for (const q of [{ active: true, currentWindow: true }, { active: true, lastFocusedWindow: true }]) {
+    try {
+      const [tab] = await chrome.tabs.query(q);
+      if (tab?.id !== undefined) return tab.id;
+    } catch { /* try the next way */ }
   }
+  return undefined;
+}
+
+async function sendToTab<T>(msg: Request): Promise<T | null> {
+  // Two tries: the page can still be starting up when the popup opens.
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const id = await activeTabId();
+    if (id !== undefined) {
+      try {
+        const reply = (await chrome.tabs.sendMessage(id, msg)) as T | undefined;
+        if (reply) return reply;
+      } catch { /* no content script answered */ }
+    }
+    if (attempt === 0) await new Promise((r) => setTimeout(r, 400));
+  }
+  return null; // not a supported site, or Safari isn't letting Loreward run here
 }
 
 async function refreshSite() {
   site = await sendToTab<StatusReply>({ type: 'ss:getStatus' });
   siteControls.hidden = !site;
   siteStatus.hidden = !!site;
-  if (!site) siteStatus.textContent = "Loreward doesn't run on this page.";
+  if (!site) {
+    siteStatus.textContent = IS_SAFARI_BUILD
+      ? 'Not seeing blurs on Google or Reddit? Safari may be blocking Loreward. Go to Settings → Apps → Safari → Extensions → Loreward and set Google and Reddit to Allow.'
+      : "Loreward doesn't run on this page.";
+    siteStatus.className = IS_SAFARI_BUILD ? 'note' : 'hint';
+  }
   render();
 }
 

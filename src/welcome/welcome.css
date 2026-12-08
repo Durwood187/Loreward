@@ -47,3 +47,5 @@ select:disabled { opacity: .55; }
 .series-list .name { font-weight: 600; }
 .series-list select { grid-column: 1 / -1; margin: 0; }
 .series-list .remove { padding: 2px 8px; font: inherit; background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+.important { background: #fff6e0; color: #6b4e00; border: 1px solid #e8c873; border-radius: 10px; padding: 12px 14px; margin: 0 0 16px; }
+@media (prefers-color-scheme: dark) { .important { background: #3a3220; color: #f2d790; border-color: #6b5a2a; } }
