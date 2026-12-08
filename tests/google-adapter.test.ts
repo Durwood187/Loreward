@@ -303,3 +303,28 @@ describe('Google AI Overview with an AI Mode block inside it', () => {
     shield.stop();
   });
 });
+
+describe('Google, mobile layout (phones)', () => {
+  let shield: Shield;
+  beforeEach(() => {
+    useDocument(loadFixture('google-mobile.html'));
+    shield = new Shield(googleAdapter, document, () => SERIES_QUERY);
+    shield.configure(matchers, true);
+    shield.start();
+  });
+  afterEach(() => shield.stop());
+
+  it('checks regular mobile results', () => {
+    expect(stateOf(el('m-result-spoiler'))).toBe('blocked');
+    expect(stateOf(el('m-result-safe'))).toBe(null);
+  });
+
+  it('checks each "Discussions and forums" item on its own', () => {
+    expect(stateOf(el('forum-spoiler'))).toBe('blocked');
+    expect(stateOf(el('forum-safe'))).toBe(null);
+  });
+
+  it('does not treat the whole Images box as one unit', () => {
+    expect(stateOf(el('images'))).toBe(null);
+  });
+});
