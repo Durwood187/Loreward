@@ -275,6 +275,24 @@ export function compileBookMentions(series: SeriesData): (text: string) => Set<n
         if (index) found.add(index);
       }
     }
+    // "book 7", "books 6 and 7", "book seven", "7th book": on a page about the series these name
+    // its books by number (only counted where the series is relevant; see Shield.judge).
+    for (const m of normalized.matchAll(BOOK_NUMBER_RE)) {
+      for (const tok of m[0].toLowerCase().match(/\d+|[a-z]+/g) ?? []) {
+        const n = /^\d+$/.test(tok) ? Number(tok) : (NUMBER_WORDS[tok] ?? ORDINAL_WORDS[tok] ?? 0);
+        if (n >= 1 && n <= series.books.length + 5) found.add(n);
+      }
+    }
     return found;
   };
 }
+
+const NUMBER_WORDS: Record<string, number> = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
+  eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20 };
+const ORDINAL_WORDS: Record<string, number> = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9,
+  tenth: 10, eleventh: 11, twelfth: 12, thirteenth: 13, fourteenth: 14, fifteenth: 15 };
+const NUM = `(?:\\d{1,2}|${Object.keys(NUMBER_WORDS).join('|')})`;
+const ORD = `(?:\\d{1,2}(?:st|nd|rd|th)|${Object.keys(ORDINAL_WORDS).join('|')})`;
+/** "book 7", "books 6 & 7", "books 6-8", "7th book". */
+const BOOK_NUMBER_RE = new RegExp(
+  `\\bbooks?\\s*#?\\s*${NUM}(?:\\s*(?:,|&|and|or|-|–|to|through)\\s*${NUM})*\\b|\\b${ORD}\\s+book\\b`, 'gi');

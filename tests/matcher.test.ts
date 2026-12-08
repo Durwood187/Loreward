@@ -348,3 +348,23 @@ describe('events (subject + cue close together)', () => {
     expect(ev(1, 'Raboniel died near Kadash, convicted')).toBe('Raboniel');
   });
 });
+
+describe('book mentions by number', () => {
+  const s = { id: 'x', name: 'X', shortName: 'X', verified: true, allowlist: [], keywords: [], terms: [],
+    books: [1, 2, 3, 4, 5, 6, 7].map((index) => ({ index, title: `Title ${index}` })) } as unknown as import('../src/core/types').SeriesData;
+  const named = (t: string) => [...compileBookMentions(s)(t)].sort((a, b) => a - b);
+  it('reads "book 7", "book seven", "7th book", "seventh book"', () => {
+    expect(named('A lot gets cleared up in book 7 early')).toEqual([7]);
+    expect(named('wait until book seven')).toEqual([7]);
+    expect(named('the 7th book is wild')).toEqual([7]);
+    expect(named('by the seventh book')).toEqual([7]);
+  });
+  it('reads lists and ranges', () => {
+    expect(named('books 5 and 6')).toEqual([5, 6]);
+    expect(named('Books 2-4 drag')).toEqual([2, 4]); // ends of a range are enough to judge
+  });
+  it('ignores unrelated numbers', () => {
+    expect(named('I read 7 books this year')).toEqual([]);
+    expect(named('booked 7 rooms')).toEqual([]);
+  });
+});

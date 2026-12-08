@@ -119,10 +119,16 @@ describe('Google, search about the series', () => {
   });
 
   it('blurs an opened answer immediately, before the usual scan pause', async () => {
-    openAnswer('paa-expandable', 'She marries Adolin at the end of book three.');
+    openAnswer('paa-expandable', 'She marries Adolin at the end of the story.');
     await tick(); // no 100 ms wait: AI answers are scanned right away
     expect(stateOf(answer('paa-expandable'))).toBe('blocked');
     expect(labelOf(answer('paa-expandable'))!.getAttribute('data-kind')).toBe('maybe');
+  });
+
+  it('treats "book three" in an answer as naming a later book', async () => {
+    openAnswer('paa-expandable', 'She marries Adolin at the end of book three.');
+    await tick();
+    expect(labelOf(answer('paa-expandable'))!.getAttribute('data-kind')).toBe('later');
   });
 
   it('revealing a question does not reveal its answer', async () => {
