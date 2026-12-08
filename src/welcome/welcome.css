@@ -39,3 +39,11 @@ select:disabled { opacity: .55; }
 .gate-title { font-weight: 700; font-size: 15px; margin: 0; }
 .gate-body { margin: 0 0 4px; color: var(--muted); font-size: 13px; line-height: 1.4; }
 .gate button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--line); }
+
+/* Pro: several series at once (same as the popup) */
+[hidden] { display: none !important; }
+.series-list { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.series-list li { display: grid; grid-template-columns: 1fr auto; gap: 4px 6px; align-items: center; padding: 8px; border: 1px solid var(--line); border-radius: 8px; }
+.series-list .name { font-weight: 600; }
+.series-list select { grid-column: 1 / -1; margin: 0; }
+.series-list .remove { padding: 2px 8px; font: inherit; background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }

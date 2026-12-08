@@ -16,7 +16,7 @@
 
     <section class="card">
       <h2><span class="step">1</span> Pick your series and the book you're on</h2>
-      <div class="pickers">
+      <div class="pickers" id="single">
         <div>
           <label for="series">Series</label>
           <select id="series"></select>
@@ -26,8 +26,14 @@
           <select id="book" disabled></select>
         </div>
       </div>
+      <div id="multi" hidden>
+        <label for="add-series">Your series</label>
+        <ul class="series-list" id="series-list"></ul>
+        <select id="add-series"></select>
+        <p class="hint">Pick the book you're on for each, or "Not started yet" for your TBR.</p>
+      </div>
       <p class="saved" id="saved" hidden>✓ Saved. You're protected on Reddit and Google search.</p>
-      <p class="hint">You can change this any time from the toolbar icon.</p>
+      <p class="hint" id="change-hint">You can change this any time from the toolbar icon.</p>
     </section>
 
     <section class="card">
@@ -42,8 +48,8 @@
     </section>
 
     <section class="card">
-      <h2><span class="step">3</span> Pin it</h2>
-      <p>Click the puzzle-piece icon in Chrome's toolbar and pin Loreward. From there you can switch it off for a site, or reveal everything on a page.</p>
+      <h2><span class="step">3</span> <span id="step3-title">Pin it</span></h2>
+      <p id="step3-body">Click the puzzle-piece icon in Chrome's toolbar and pin Loreward. From there you can switch it off for a site, or reveal everything on a page.</p>
     </section>
 
     <p class="privacy">Everything stays on your device: no accounts, no tracking, no data sent anywhere.</p>
