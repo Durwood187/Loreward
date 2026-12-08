@@ -9,6 +9,8 @@
 * { box-sizing: border-box; }
 body { margin: 0; width: 300px; background: var(--bg); color: var(--fg);
        font: 13px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+/* Safari on iPhone shows the popup as a full-width sheet: fill it. Chrome keeps 300px. */
+html.safari body { width: auto; min-width: 300px; }
 header { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
 h1 { font-size: 15px; margin: 0; flex: 1; }
 section { padding: 12px 14px; }

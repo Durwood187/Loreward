@@ -28,6 +28,8 @@ const siteName = $('site-name');
 const siteEnabled = $<HTMLInputElement>('site-enabled');
 const revealBtn = $<HTMLButtonElement>('reveal-all');
 
+if (IS_SAFARI_BUILD) document.documentElement.classList.add('safari');
+
 let settings: Settings;
 let site: StatusReply | null = null;
 
