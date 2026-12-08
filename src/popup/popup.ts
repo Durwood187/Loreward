@@ -63,26 +63,56 @@ async function save(patch: Partial<Settings>) {
   setTimeout(refreshSite, 250);
 }
 
+// TEMP diagnostics for Safari on iPhone: what each step returned. Remove before release.
+const diag: string[] = [];
+const errText = (e: unknown) => (e instanceof Error ? e.message : String(e)).slice(0, 80);
+
 async function activeTabId(): Promise<number | undefined> {
   // Safari on iPhone doesn't always report a "current window" to the popup; fall back to the last focused one.
-  for (const q of [{ active: true, currentWindow: true }, { active: true, lastFocusedWindow: true }]) {
+  const queries: [string, chrome.tabs.QueryInfo][] = [
+    ['cur', { active: true, currentWindow: true }],
+    ['last', { active: true, lastFocusedWindow: true }],
+    ['any', { active: true }],
+  ];
+  for (const [name, q] of queries) {
     try {
-      const [tab] = await chrome.tabs.query(q);
-      if (tab?.id !== undefined) return tab.id;
-    } catch { /* try the next way */ }
+      const tabs = await chrome.tabs.query(q);
+      diag.push(`${name}:${tabs.length}${tabs[0] ? ` id=${tabs[0].id}` : ''}`);
+      if (tabs[0]?.id !== undefined) return tabs[0].id;
+    } catch (e) { diag.push(`${name}:err ${errText(e)}`); }
   }
   return undefined;
 }
 
+/** Callback style, which some Safari versions handle better than the promise style. */
+function sendWithCallback<T>(id: number, msg: Request): Promise<T | undefined> {
+  return new Promise((resolve, reject) => {
+    chrome.tabs.sendMessage(id, msg, (reply) => {
+      const err = chrome.runtime.lastError;
+      if (err) reject(new Error(err.message)); else resolve(reply as T);
+    });
+  });
+}
+
 async function sendToTab<T>(msg: Request): Promise<T | null> {
+  diag.length = 0;
   // Two tries: the page can still be starting up when the popup opens.
   for (let attempt = 0; attempt < 2; attempt++) {
     const id = await activeTabId();
     if (id !== undefined) {
-      try {
-        const reply = (await chrome.tabs.sendMessage(id, msg)) as T | undefined;
-        if (reply) return reply;
-      } catch { /* no content script answered */ }
+      const ways: [string, () => Promise<T | undefined>][] = [
+        ['promise', () => chrome.tabs.sendMessage(id, msg) as Promise<T | undefined>],
+        ['callback', () => sendWithCallback<T>(id, msg)],
+      ];
+      const b = (globalThis as { browser?: typeof chrome }).browser;
+      if (b?.tabs?.sendMessage) ways.push(['browser', () => b.tabs.sendMessage(id, msg) as Promise<T | undefined>]);
+      for (const [name, send] of ways) {
+        try {
+          const reply = await send();
+          diag.push(`${name}:${reply ? 'ok' : 'empty'}`);
+          if (reply) return reply;
+        } catch (e) { diag.push(`${name}:err ${errText(e)}`); }
+      }
     }
     if (attempt === 0) await new Promise((r) => setTimeout(r, 400));
   }
@@ -98,6 +128,7 @@ async function refreshSite() {
       ? 'Not seeing blurs on Google or Reddit? Safari may be blocking Loreward. Go to Settings → Apps → Safari → Extensions → Loreward and set Google and Reddit to Allow.'
       : "Loreward doesn't run on this page.";
     siteStatus.className = IS_SAFARI_BUILD ? 'note' : 'hint';
+    if (IS_SAFARI_BUILD) siteStatus.textContent += `  [test: ${diag.join(' | ')}]`;
   }
   render();
 }
