@@ -121,12 +121,8 @@ class ViewController: UIViewController, WKNavigationDelegate, WKScriptMessageHan
                 latestState = "unverified: \(error.localizedDescription)"
             }
         }
-        var entitlementCount = 0, allCount = 0
-        for await _ in Transaction.currentEntitlements { entitlementCount += 1 }
-        for await _ in Transaction.all { allCount += 1 }
-        let debug = "[test info] entitlements: \(entitlementCount), all: \(allCount), latest: \(latestState)"  // TODO remove before release
         UserDefaults(suiteName: appGroupID)?.set(pro, forKey: "isPro")
-        show(pro: pro, note: [note ?? (pro ? nil : problem), debug].compactMap { $0 }.joined(separator: "\n"))
+        show(pro: pro, note: note ?? (pro ? nil : (problem ?? (latestState.hasPrefix("unverified") ? "Your purchase couldn't be verified (\(latestState))." : nil))))
     }
 
     private func show(pro: Bool? = nil, note: String? = nil) {
