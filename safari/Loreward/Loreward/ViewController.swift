@@ -110,8 +110,23 @@ class ViewController: UIViewController, WKNavigationDelegate, WKScriptMessageHan
                 if t.productID == proProductID { problem = "Your purchase is on file but couldn't be verified (\(error.localizedDescription))." }
             }
         }
+        // Fallback: the latest transaction for Pro, in case currentEntitlements comes back empty.
+        var latestState = "none"
+        if let latest = await Transaction.latest(for: proProductID) {
+            switch latest {
+            case .verified(let t):
+                latestState = t.revocationDate == nil ? "verified" : "revoked"
+                if t.revocationDate == nil { pro = true }
+            case .unverified(_, let error):
+                latestState = "unverified: \(error.localizedDescription)"
+            }
+        }
+        var entitlementCount = 0, allCount = 0
+        for await _ in Transaction.currentEntitlements { entitlementCount += 1 }
+        for await _ in Transaction.all { allCount += 1 }
+        let debug = "[test info] entitlements: \(entitlementCount), all: \(allCount), latest: \(latestState)"  // TODO remove before release
         UserDefaults(suiteName: appGroupID)?.set(pro, forKey: "isPro")
-        show(pro: pro, note: note ?? (pro ? nil : problem))
+        show(pro: pro, note: [note ?? (pro ? nil : problem), debug].compactMap { $0 }.joined(separator: "\n"))
     }
 
     private func show(pro: Bool? = nil, note: String? = nil) {
