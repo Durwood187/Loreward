@@ -2,7 +2,7 @@
 // Wires settings (chrome.storage) and popup messages to the Shield.
 
 import { compileMatcher, compileRelevance, compileBookMentions } from '../core/matcher';
-import { loadSettings, onSettingsChanged, effectiveActive, findSeries } from '../core/settings';
+import { loadSettings, onSettingsChanged, effectiveActive, findSeries, PAGE_CMD_KEY, PAGE_REPLY_KEY } from '../core/settings';
 import type { Request, StatusReply, RevealAllReply } from '../core/messages';
 import { adapterForHost } from './adapters';
 import { Shield, type ActiveMatcher } from './shield';
@@ -37,16 +37,25 @@ if (adapter) {
   applySettings();
   onSettingsChanged(applySettings);
 
+  const answer = (msg: Request): StatusReply | RevealAllReply | undefined => {
+    if (msg?.type === 'ss:getStatus') return { siteId: adapter.id, siteName: adapter.name, blockedCount: shield.blockedCount() };
+    if (msg?.type === 'ss:revealAll') return { revealed: shield.revealAll() };
+    return undefined;
+  };
+
   chrome.runtime.onMessage.addListener((msg: Request, _sender, sendResponse) => {
-    let reply: StatusReply | RevealAllReply | undefined;
-    if (msg?.type === 'ss:getStatus') {
-      reply = { siteId: adapter.id, siteName: adapter.name, blockedCount: shield.blockedCount() };
-    } else if (msg?.type === 'ss:revealAll') {
-      reply = { revealed: shield.revealAll() };
-    }
-    if (!reply) return;
-    // Safari on iPhone delivers sendResponse() as empty; it wants the reply returned as a promise.
-    if (IS_SAFARI_BUILD) return Promise.resolve(reply);
-    sendResponse(reply);
+    const reply = answer(msg);
+    if (reply) sendResponse(reply);
   });
+
+  // Safari on iPhone: tab messages from the popup arrive empty, so the popup also
+  // posts its request in storage. Only the page the reader is looking at answers.
+  if (IS_SAFARI_BUILD) {
+    chrome.storage.onChanged.addListener((changes, area) => {
+      const cmd = area === 'local' ? changes[PAGE_CMD_KEY]?.newValue as { id: number; msg: Request } | undefined : undefined;
+      if (!cmd || document.visibilityState !== 'visible') return;
+      const reply = answer(cmd.msg);
+      if (reply) chrome.storage.local.set({ [PAGE_REPLY_KEY]: { id: cmd.id, reply } });
+    });
+  }
 }

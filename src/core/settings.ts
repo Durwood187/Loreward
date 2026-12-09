@@ -88,8 +88,15 @@ export async function saveSettings(patch: Partial<Settings>): Promise<void> {
 }
 
 /** Calls back whenever any setting changes (from the popup, another tab, etc.). */
+/** Storage keys for the popup-to-page channel used on Safari, where tab messages arrive empty. */
+export const PAGE_CMD_KEY = 'ss_cmd';
+export const PAGE_REPLY_KEY = 'ss_reply';
+
 export function onSettingsChanged(callback: () => void): void {
-  chrome.storage.onChanged.addListener((_changes, area) => {
-    if (area === 'local') callback();
+  chrome.storage.onChanged.addListener((changes, area) => {
+    if (area !== 'local') return;
+    // The popup-to-page channel (Safari) isn't a settings change.
+    if (Object.keys(changes).every((k) => k === PAGE_CMD_KEY || k === PAGE_REPLY_KEY)) return;
+    callback();
   });
 }

@@ -2,7 +2,7 @@
 // and "reveal all on this page".
 
 import { ALL_SERIES } from '../generated/series-index';
-import { loadSettings, saveSettings, maxActiveSeries, shouldShowRatingPrompt, PAYMENTS_ENABLED, type Settings } from '../core/settings';
+import { PAGE_CMD_KEY, PAGE_REPLY_KEY, loadSettings, saveSettings, maxActiveSeries, shouldShowRatingPrompt, PAYMENTS_ENABLED, type Settings } from '../core/settings';
 import { REVIEWS_URL } from '../core/links';
 import { renderPickers, renderSeriesList, pickSeries, pickBook } from '../ui/pickers';
 import { initGate, allowPick, isProUser, gateReady } from '../ui/gate';
@@ -94,6 +94,25 @@ function sendWithCallback<T>(id: number, msg: Request): Promise<T | undefined> {
   });
 }
 
+/** Safari fallback: post the request in storage and wait briefly for the visible page to answer. */
+function sendViaStorage<T>(msg: Request): Promise<T | null> {
+  const id = Date.now() + Math.random();
+  return new Promise((resolve) => {
+    const done = (reply: T | null) => {
+      chrome.storage.onChanged.removeListener(listener);
+      clearTimeout(timer);
+      resolve(reply);
+    };
+    const listener = (changes: Record<string, chrome.storage.StorageChange>, area: string) => {
+      const r = area === 'local' ? changes[PAGE_REPLY_KEY]?.newValue as { id: number; reply: T } | undefined : undefined;
+      if (r?.id === id) done(r.reply);
+    };
+    const timer = setTimeout(() => done(null), 1200);
+    chrome.storage.onChanged.addListener(listener);
+    chrome.storage.local.set({ [PAGE_CMD_KEY]: { id, msg } });
+  });
+}
+
 async function sendToTab<T>(msg: Request): Promise<T | null> {
   diag.length = 0;
   // Two tries: the page can still be starting up when the popup opens.
@@ -113,6 +132,11 @@ async function sendToTab<T>(msg: Request): Promise<T | null> {
           if (reply) return reply;
         } catch (e) { diag.push(`${name}:err ${errText(e)}`); }
       }
+    }
+    if (IS_SAFARI_BUILD) {
+      const reply = await sendViaStorage<T>(msg);
+      diag.push(`storage:${reply ? 'ok' : 'none'}`);
+      if (reply) return reply;
     }
     if (attempt === 0) await new Promise((r) => setTimeout(r, 400));
   }
