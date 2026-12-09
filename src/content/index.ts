@@ -6,6 +6,7 @@ import { loadSettings, onSettingsChanged, effectiveActive, findSeries } from '..
 import type { Request, StatusReply, RevealAllReply } from '../core/messages';
 import { adapterForHost } from './adapters';
 import { Shield, type ActiveMatcher } from './shield';
+import { IS_SAFARI_BUILD } from '../core/native';
 
 const adapter = adapterForHost(location.hostname);
 
@@ -37,12 +38,15 @@ if (adapter) {
   onSettingsChanged(applySettings);
 
   chrome.runtime.onMessage.addListener((msg: Request, _sender, sendResponse) => {
+    let reply: StatusReply | RevealAllReply | undefined;
     if (msg?.type === 'ss:getStatus') {
-      const reply: StatusReply = { siteId: adapter.id, siteName: adapter.name, blockedCount: shield.blockedCount() };
-      sendResponse(reply);
+      reply = { siteId: adapter.id, siteName: adapter.name, blockedCount: shield.blockedCount() };
     } else if (msg?.type === 'ss:revealAll') {
-      const reply: RevealAllReply = { revealed: shield.revealAll() };
-      sendResponse(reply);
+      reply = { revealed: shield.revealAll() };
     }
+    if (!reply) return;
+    // Safari on iPhone delivers sendResponse() as empty; it wants the reply returned as a promise.
+    if (IS_SAFARI_BUILD) return Promise.resolve(reply);
+    sendResponse(reply);
   });
 }
