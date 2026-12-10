@@ -91,12 +91,14 @@ export async function saveSettings(patch: Partial<Settings>): Promise<void> {
 /** Storage keys for the popup-to-page channel used on Safari, where tab messages arrive empty. */
 export const PAGE_CMD_KEY = 'ss_cmd';
 export const PAGE_REPLY_KEY = 'ss_reply';
+/** What the page last reported about itself (Safari), so the popup can show it even if the page is paused. */
+export const PAGE_STATUS_KEY = 'ss_page';
 
 export function onSettingsChanged(callback: () => void): void {
   chrome.storage.onChanged.addListener((changes, area) => {
     if (area !== 'local') return;
     // The popup-to-page channel (Safari) isn't a settings change.
-    if (Object.keys(changes).every((k) => k === PAGE_CMD_KEY || k === PAGE_REPLY_KEY)) return;
+    if (Object.keys(changes).every((k) => k === PAGE_CMD_KEY || k === PAGE_REPLY_KEY || k === PAGE_STATUS_KEY)) return;
     callback();
   });
 }

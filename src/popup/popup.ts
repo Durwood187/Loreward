@@ -2,7 +2,7 @@
 // and "reveal all on this page".
 
 import { ALL_SERIES } from '../generated/series-index';
-import { PAGE_CMD_KEY, PAGE_REPLY_KEY, loadSettings, saveSettings, maxActiveSeries, shouldShowRatingPrompt, PAYMENTS_ENABLED, type Settings } from '../core/settings';
+import { PAGE_CMD_KEY, PAGE_REPLY_KEY, PAGE_STATUS_KEY, loadSettings, saveSettings, maxActiveSeries, shouldShowRatingPrompt, PAYMENTS_ENABLED, type Settings } from '../core/settings';
 import { REVIEWS_URL } from '../core/links';
 import { renderPickers, renderSeriesList, pickSeries, pickBook } from '../ui/pickers';
 import { initGate, allowPick, isProUser, gateReady } from '../ui/gate';
@@ -143,8 +143,20 @@ async function sendToTab<T>(msg: Request): Promise<T | null> {
   return null; // not a supported site, or Safari isn't letting Loreward run here
 }
 
+/** Safari: the status the page last posted, if it's recent enough to be the page under this popup. */
+async function postedStatus(): Promise<StatusReply | null> {
+  const p = (await chrome.storage.local.get(PAGE_STATUS_KEY))[PAGE_STATUS_KEY] as
+    (StatusReply & { at: number; vis: string; why: string }) | undefined;
+  if (!p) { diag.push('posted:none'); return null; }
+  const age = Math.round((Date.now() - p.at) / 1000);
+  diag.push(`posted:${p.siteId} n=${p.blockedCount} ${age}s ${p.vis} ${p.why}`);
+  // The page re-posts every 1.5s while visible and again when it's paused, so a fresh post is this page.
+  return age <= 5 ? { siteId: p.siteId, siteName: p.siteName, blockedCount: p.blockedCount } : null;
+}
+
 async function refreshSite() {
   site = await sendToTab<StatusReply>({ type: 'ss:getStatus' });
+  if (!site && IS_SAFARI_BUILD) site = await postedStatus();
   siteControls.hidden = !site;
   siteStatus.hidden = !!site;
   if (!site) {
