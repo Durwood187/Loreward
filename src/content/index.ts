@@ -2,7 +2,7 @@
 // Wires settings (chrome.storage) and popup messages to the Shield.
 
 import { compileMatcher, compileRelevance, compileBookMentions } from '../core/matcher';
-import { loadSettings, onSettingsChanged, effectiveActive, findSeries, PAGE_CMD_KEY, PAGE_REPLY_KEY, PAGE_STATUS_KEY } from '../core/settings';
+import { loadSettings, onSettingsChanged, effectiveActive, findSeries, PAGE_CMD_KEY, PAGE_STATUS_KEY } from '../core/settings';
 import type { Request, StatusReply, RevealAllReply } from '../core/messages';
 import { adapterForHost } from './adapters';
 import { Shield, type ActiveMatcher } from './shield';
@@ -48,27 +48,26 @@ if (adapter) {
     if (reply) sendResponse(reply);
   });
 
-  // Safari on iPhone: tab messages from the popup arrive empty, so the popup also
-  // posts its request in storage. Only the page the reader is looking at answers.
   if (IS_SAFARI_BUILD) {
-    // Safari on iPhone: the popup can't get an answer from the page (tab messages come back
-    // empty, and the page may be paused while the popup sheet is open). So the page posts
-    // its own status in storage whenever it changes, and picks up "reveal all" requests
-    // from storage, including ones made while it was paused.
+    // Safari on iPhone pauses the page while the popup is open, so the page can't answer it.
+    // Instead the page posts its own status to storage whenever it changes (and as it's
+    // paused), and picks up "reveal all" requests from storage once it's showing again.
     let lastPosted = '';
+    let lastPostedAt = 0;
     let lastReveal = 0;
     const post = (why: string) => {
       const status = { siteId: adapter.id, siteName: adapter.name, blockedCount: shield.blockedCount() };
       const key = JSON.stringify(status) + document.visibilityState;
-      if (key === lastPosted && why === 'tick') return;
+      // While nothing changes, re-post every few seconds so the popup knows the post is current.
+      if (why === 'tick' && key === lastPosted && Date.now() - lastPostedAt < 3000) return;
       lastPosted = key;
-      chrome.storage.local.set({ [PAGE_STATUS_KEY]: { ...status, at: Date.now(), vis: document.visibilityState, why } });
+      lastPostedAt = Date.now();
+      chrome.storage.local.set({ [PAGE_STATUS_KEY]: { ...status, at: lastPostedAt, vis: document.visibilityState, why } });
     };
     const handleCmd = (cmd: { id: number; msg: Request } | undefined) => {
       if (!cmd || cmd.id <= lastReveal) return;
       lastReveal = cmd.id;
-      const reply = answer(cmd.msg);
-      if (reply) chrome.storage.local.set({ [PAGE_REPLY_KEY]: { id: cmd.id, reply } });
+      answer(cmd.msg);
       post('cmd');
     };
     chrome.storage.onChanged.addListener((changes, area) => {

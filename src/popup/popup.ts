@@ -2,7 +2,7 @@
 // and "reveal all on this page".
 
 import { ALL_SERIES } from '../generated/series-index';
-import { PAGE_CMD_KEY, PAGE_REPLY_KEY, PAGE_STATUS_KEY, loadSettings, saveSettings, maxActiveSeries, shouldShowRatingPrompt, PAYMENTS_ENABLED, type Settings } from '../core/settings';
+import { PAGE_CMD_KEY, PAGE_STATUS_KEY, loadSettings, saveSettings, maxActiveSeries, shouldShowRatingPrompt, PAYMENTS_ENABLED, type Settings } from '../core/settings';
 import { REVIEWS_URL } from '../core/links';
 import { renderPickers, renderSeriesList, pickSeries, pickBook } from '../ui/pickers';
 import { initGate, allowPick, isProUser, gateReady } from '../ui/gate';
@@ -63,100 +63,30 @@ async function save(patch: Partial<Settings>) {
   setTimeout(refreshSite, 250);
 }
 
-// TEMP diagnostics for Safari on iPhone: what each step returned. Remove before release.
-const diag: string[] = [];
-const errText = (e: unknown) => (e instanceof Error ? e.message : String(e)).slice(0, 80);
-
-async function activeTabId(): Promise<number | undefined> {
-  // Safari on iPhone doesn't always report a "current window" to the popup; fall back to the last focused one.
-  const queries: [string, chrome.tabs.QueryInfo][] = [
-    ['cur', { active: true, currentWindow: true }],
-    ['last', { active: true, lastFocusedWindow: true }],
-    ['any', { active: true }],
-  ];
-  for (const [name, q] of queries) {
-    try {
-      const tabs = await chrome.tabs.query(q);
-      diag.push(`${name}:${tabs.length}${tabs[0] ? ` id=${tabs[0].id}` : ''}`);
-      if (tabs[0]?.id !== undefined) return tabs[0].id;
-    } catch (e) { diag.push(`${name}:err ${errText(e)}`); }
-  }
-  return undefined;
-}
-
-/** Callback style, which some Safari versions handle better than the promise style. */
-function sendWithCallback<T>(id: number, msg: Request): Promise<T | undefined> {
-  return new Promise((resolve, reject) => {
-    chrome.tabs.sendMessage(id, msg, (reply) => {
-      const err = chrome.runtime.lastError;
-      if (err) reject(new Error(err.message)); else resolve(reply as T);
-    });
-  });
-}
-
-/** Safari fallback: post the request in storage and wait briefly for the visible page to answer. */
-function sendViaStorage<T>(msg: Request): Promise<T | null> {
-  const id = Date.now() + Math.random();
-  return new Promise((resolve) => {
-    const done = (reply: T | null) => {
-      chrome.storage.onChanged.removeListener(listener);
-      clearTimeout(timer);
-      resolve(reply);
-    };
-    const listener = (changes: Record<string, chrome.storage.StorageChange>, area: string) => {
-      const r = area === 'local' ? changes[PAGE_REPLY_KEY]?.newValue as { id: number; reply: T } | undefined : undefined;
-      if (r?.id === id) done(r.reply);
-    };
-    const timer = setTimeout(() => done(null), 1200);
-    chrome.storage.onChanged.addListener(listener);
-    chrome.storage.local.set({ [PAGE_CMD_KEY]: { id, msg } });
-  });
-}
-
 async function sendToTab<T>(msg: Request): Promise<T | null> {
-  diag.length = 0;
-  // Two tries: the page can still be starting up when the popup opens.
-  for (let attempt = 0; attempt < 2; attempt++) {
-    const id = await activeTabId();
-    if (id !== undefined) {
-      const ways: [string, () => Promise<T | undefined>][] = [
-        ['promise', () => chrome.tabs.sendMessage(id, msg) as Promise<T | undefined>],
-        ['callback', () => sendWithCallback<T>(id, msg)],
-      ];
-      const b = (globalThis as { browser?: typeof chrome }).browser;
-      if (b?.tabs?.sendMessage) ways.push(['browser', () => b.tabs.sendMessage(id, msg) as Promise<T | undefined>]);
-      for (const [name, send] of ways) {
-        try {
-          const reply = await send();
-          diag.push(`${name}:${reply ? 'ok' : 'empty'}`);
-          if (reply) return reply;
-        } catch (e) { diag.push(`${name}:err ${errText(e)}`); }
-      }
-    }
-    if (IS_SAFARI_BUILD) {
-      const reply = await sendViaStorage<T>(msg);
-      diag.push(`storage:${reply ? 'ok' : 'none'}`);
-      if (reply) return reply;
-    }
-    if (attempt === 0) await new Promise((r) => setTimeout(r, 400));
+  try {
+    const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+    if (tab?.id === undefined) return null;
+    return ((await chrome.tabs.sendMessage(tab.id, msg)) as T | undefined) ?? null;
+  } catch {
+    return null; // not a supported site (no content script to answer)
   }
-  return null; // not a supported site, or Safari isn't letting Loreward run here
 }
 
-/** Safari: the status the page last posted, if it's recent enough to be the page under this popup. */
+/**
+ * Safari on iPhone pauses the page while this popup is open, so the page can't answer.
+ * Instead it posts its status to storage as it changes and again as it's paused;
+ * a post from the last few seconds is the page under this popup.
+ */
 async function postedStatus(): Promise<StatusReply | null> {
   const p = (await chrome.storage.local.get(PAGE_STATUS_KEY))[PAGE_STATUS_KEY] as
-    (StatusReply & { at: number; vis: string; why: string }) | undefined;
-  if (!p) { diag.push('posted:none'); return null; }
-  const age = Math.round((Date.now() - p.at) / 1000);
-  diag.push(`posted:${p.siteId} n=${p.blockedCount} ${age}s ${p.vis} ${p.why}`);
-  // The page re-posts every 1.5s while visible and again when it's paused, so a fresh post is this page.
-  return age <= 5 ? { siteId: p.siteId, siteName: p.siteName, blockedCount: p.blockedCount } : null;
+    (StatusReply & { at: number }) | undefined;
+  if (!p || Date.now() - p.at > 5000) return null;
+  return { siteId: p.siteId, siteName: p.siteName, blockedCount: p.blockedCount };
 }
 
 async function refreshSite() {
-  site = await sendToTab<StatusReply>({ type: 'ss:getStatus' });
-  if (!site && IS_SAFARI_BUILD) site = await postedStatus();
+  site = IS_SAFARI_BUILD ? await postedStatus() : await sendToTab<StatusReply>({ type: 'ss:getStatus' });
   siteControls.hidden = !site;
   siteStatus.hidden = !!site;
   if (!site) {
@@ -164,7 +94,6 @@ async function refreshSite() {
       ? 'Not seeing blurs on Google or Reddit? Safari may be blocking Loreward. Go to Settings → Apps → Safari → Extensions → Loreward and set Google and Reddit to Allow.'
       : "Loreward doesn't run on this page.";
     siteStatus.className = IS_SAFARI_BUILD ? 'note' : 'hint';
-    if (IS_SAFARI_BUILD) siteStatus.textContent += `  [test: ${diag.join(' | ')}]`;
   }
   render();
 }
@@ -193,6 +122,13 @@ rateLink.addEventListener('click', () => save({ ratingPrompt: 'done' }));
 rateDismiss.addEventListener('click', () => save({ ratingPrompt: 'done' }));
 
 revealBtn.addEventListener('click', async () => {
+  if (IS_SAFARI_BUILD) {
+    // The page picks this up as soon as it's showing again (see content/index.ts).
+    await chrome.storage.local.set({ [PAGE_CMD_KEY]: { id: Date.now(), msg: { type: 'ss:revealAll' } } });
+    revealBtn.disabled = true;
+    revealBtn.textContent = 'Close this panel to see the page';
+    return;
+  }
   await sendToTab<RevealAllReply>({ type: 'ss:revealAll' });
   await refreshSite();
 });
