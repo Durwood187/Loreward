@@ -55,6 +55,9 @@ function copyStatic() {
   if (args.has('--safari')) {
     const manifest = JSON.parse(readFileSync(join(dist, 'manifest.json'), 'utf8'));
     manifest.permissions = [...manifest.permissions, 'nativeMessaging'];
+    // Apple's limits for Safari extensions: name ≤ 40 characters, description ≤ 112.
+    manifest.name = 'Loreward: Book Spoiler Shield';
+    manifest.description = "Blurs book spoilers on Google and Reddit, including AI answers, based on the book you're on. 100% private.";
     writeFileSync(join(dist, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   }
   for (const icon of readdirSync(join(root, 'public', 'icons'))) {
