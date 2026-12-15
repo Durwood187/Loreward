@@ -333,4 +333,14 @@ describe('Google, mobile layout (phones)', () => {
   it('does not treat the whole Images box as one unit', () => {
     expect(stateOf(el('images'))).toBe(null);
   });
+
+  it('checks each video in the Videos box', () => {
+    expect(stateOf(el('video-spoiler'))).toBe('blocked');
+    expect(stateOf(el('video-safe'))).toBe(null);
+  });
+
+  it('checks each "People also search for" suggestion', () => {
+    expect(stateOf(el('chip-spoiler'))).toBe('blocked');
+    expect(stateOf(el('chip-safe'))).toBe(null);
+  });
 });

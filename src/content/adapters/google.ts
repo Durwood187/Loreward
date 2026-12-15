@@ -13,6 +13,10 @@
 //                              one item in the mobile "Discussions and forums" box (Reddit,
 //                              Facebook...). The same controller also wraps the Images box,
 //                              which has no level-3 heading, so it isn't a unit.
+//   [data-vid]                 one video in the Videos box (YouTube etc.), mobile and desktop
+//   #rso/#bres a[href^="/search"]
+//                              one "People also search for" suggestion (a link to another
+//                              search, e.g. "How does Kaladin become a Herald")
 //   .related-question-pair     one "People also ask" item, in two parts:
 //     [role="button"][aria-expanded]   the question (normal checking)
 //     [jsname="NRdf4c"]                the answer area; Google fills it with an
@@ -31,12 +35,21 @@ const AI_ANSWERS = [
   '[data-subtree="aimc"]:not(#eKIzJc *)',
   '.related-question-pair [jsname="NRdf4c"]',
 ];
+// Suggestion links also appear inside other units ("More results from Reddit"); those
+// are covered by their unit already, so skip them to avoid a box inside a box.
+const NOT_INSIDE_UNIT = [
+  '#eKIzJc', '.related-question-pair', '[jscontroller="SC7lYd"]', '[data-dsrp]',
+  '[jscontroller="aD8OEe"]', '[data-vid]',
+].map((s) => `:not(${s} *)`).join('');
+
 const UNITS = [
   ...AI_ANSWERS,
   '.related-question-pair [role="button"][aria-expanded]',
   '[jscontroller="SC7lYd"]',
   '[data-dsrp]:not(#eKIzJc *)',
   '[jscontroller="aD8OEe"]:has([role="heading"][aria-level="3"]):not(.related-question-pair *):not(#eKIzJc *)',
+  '[data-vid]:not(#eKIzJc *)',
+  ...['#rso', '#bres'].map((box) => `${box} a[href^="/search"]${NOT_INSIDE_UNIT}`),
 ].join(', ');
 
 export const googleAdapter: SiteAdapter = {

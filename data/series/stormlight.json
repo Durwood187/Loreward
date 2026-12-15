@@ -1423,7 +1423,10 @@
       "caseSensitive": true,
       "confidence": "high",
       "wikiChecked": true,
-      "notes": "Title of Lezian; case-sensitive to avoid generic 'pursuer'."
+      "notes": "Title of Lezian; case-sensitive to avoid generic 'pursuer'. Alias 'The Pursuer' for titles (e.g. 'Kaladin vs The Pursuer').",
+      "aliases": [
+        "The Pursuer"
+      ]
     },
     {
       "term": "Towerlight",
