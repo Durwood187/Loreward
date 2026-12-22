@@ -3,7 +3,7 @@
 
 import { ALL_SERIES } from '../generated/series-index';
 import { PAGE_CMD_KEY, PAGE_STATUS_KEY, loadSettings, saveSettings, maxActiveSeries, shouldShowRatingPrompt, PAYMENTS_ENABLED, type Settings } from '../core/settings';
-import { REVIEWS_URL } from '../core/links';
+import { REVIEWS_URL, APP_STORE_REVIEW_URL } from '../core/links';
 import { renderPickers, renderSeriesList, pickSeries, pickBook } from '../ui/pickers';
 import { initGate, allowPick, isProUser, gateReady } from '../ui/gate';
 import { IS_SAFARI_BUILD } from '../core/native';
@@ -21,7 +21,8 @@ const addEl = $<HTMLSelectElement>('add-series');
 const rateEl = $('rate');
 const rateLink = $<HTMLAnchorElement>('rate-link');
 const rateDismiss = $<HTMLButtonElement>('rate-dismiss');
-rateLink.href = REVIEWS_URL;
+// iPhone readers rate on the App Store; Chrome readers on the Chrome Web Store.
+rateLink.href = IS_SAFARI_BUILD ? APP_STORE_REVIEW_URL : REVIEWS_URL;
 const siteStatus = $('site-status');
 const siteControls = $('site-controls');
 const siteName = $('site-name');
