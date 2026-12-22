@@ -125,7 +125,7 @@
         "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
         "CODE_SIGN_ENTITLEMENTS": "Loreward/Loreward.entitlements",
         "CODE_SIGN_STYLE": "Automatic",
-        "CURRENT_PROJECT_VERSION": "2",
+        "CURRENT_PROJECT_VERSION": "3",
         "DEVELOPMENT_TEAM": "42ZMDMBC54",
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_FILE": "Loreward/Info.plist",
@@ -140,7 +140,7 @@
           "$(inherited)",
           "@executable_path/Frameworks",
         ],
-        "MARKETING_VERSION": "1.0.1",
+        "MARKETING_VERSION": "1.0.2",
         "OTHER_LDFLAGS": [
           "-framework",
           "SafariServices",
@@ -171,7 +171,7 @@
       "build-settings": {
         "CODE_SIGN_ENTITLEMENTS": "Loreward Extension/Loreward Extension.entitlements",
         "CODE_SIGN_STYLE": "Automatic",
-        "CURRENT_PROJECT_VERSION": "2",
+        "CURRENT_PROJECT_VERSION": "3",
         "DEVELOPMENT_TEAM": "42ZMDMBC54",
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_FILE": "Loreward Extension/Info.plist",
@@ -183,7 +183,7 @@
           "@executable_path/Frameworks",
           "@executable_path/../../Frameworks",
         ],
-        "MARKETING_VERSION": "1.0.1",
+        "MARKETING_VERSION": "1.0.2",
         "OTHER_LDFLAGS": [
           "-framework",
           "SafariServices",
