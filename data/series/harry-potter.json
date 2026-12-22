@@ -1,0 +1,1798 @@
+{
+  "$schema": "../schema.json",
+  "id": "harry-potter",
+  "name": "Harry Potter",
+  "shortName": "Harry Potter",
+  "verified": false,
+  "books": [
+    {
+      "index": 1,
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "kind": "novel",
+      "aliases": [
+        "Philosopher's Stone",
+        "Sorcerer's Stone",
+        "Harry Potter and the Philosopher's Stone"
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Harry Potter and the Chamber of Secrets",
+      "kind": "novel",
+      "aliases": [
+        "Chamber of Secrets"
+      ]
+    },
+    {
+      "index": 3,
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "kind": "novel",
+      "aliases": [
+        "Prisoner of Azkaban"
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Harry Potter and the Goblet of Fire",
+      "kind": "novel",
+      "aliases": [
+        "Goblet of Fire"
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Harry Potter and the Order of the Phoenix",
+      "kind": "novel",
+      "aliases": [
+        "Order of the Phoenix"
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Harry Potter and the Half-Blood Prince",
+      "kind": "novel",
+      "aliases": [
+        "Half-Blood Prince"
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Harry Potter and the Deathly Hallows",
+      "kind": "novel",
+      "aliases": [
+        "Deathly Hallows"
+      ]
+    }
+  ],
+  "allowlist": [
+    "Stone",
+    "Chamber",
+    "Secrets",
+    "Prisoner",
+    "Goblet",
+    "Fire",
+    "Order",
+    "Phoenix",
+    "Prince",
+    "Hallows",
+    "Potter",
+    "Harry"
+  ],
+  "keywords": [
+    "Harry Potter",
+    "Hogwarts",
+    "J.K. Rowling",
+    "Rowling",
+    "Dumbledore",
+    "Voldemort",
+    "Hermione",
+    "Gryffindor",
+    "Slytherin",
+    "Quidditch",
+    "Muggle",
+    "Diagon Alley",
+    "Sorcerer's Stone",
+    "Philosopher's Stone",
+    "HBO Harry Potter"
+  ],
+  "terms": [
+    {
+      "term": "Harry Potter",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hermione Granger",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ron Weasley",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Albus Dumbledore",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Dumbledore",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Rubeus Hagrid",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Severus Snape",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Draco Malfoy",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Neville Longbottom",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Minerva McGonagall",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Quirrell",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hogwarts",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Voldemort",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Gryffindor",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Slytherin",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hufflepuff",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ravenclaw",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Quidditch",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Diagon Alley",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Gringotts",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hedwig",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Fluffy",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Norbert",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Nicolas Flamel",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Platform Nine and Three-Quarters",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Mirror of Erised",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Invisibility Cloak",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sorting Hat",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Dursleys",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Privet Drive",
+      "introducedIn": 1,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Dobby",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Gilderoy Lockhart",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Lockhart"
+      ]
+    },
+    {
+      "term": "Moaning Myrtle",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Tom Riddle",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Tom Marvolo Riddle"
+      ],
+      "notes": "The diary's owner; the name itself is the book-2 twist."
+    },
+    {
+      "term": "Basilisk",
+      "introducedIn": 2,
+      "type": "creature",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Aragog",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Lucius Malfoy",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Colin Creevey",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Fawkes",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Parseltongue",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Parselmouth"
+      ]
+    },
+    {
+      "term": "Heir of Slytherin",
+      "introducedIn": 2,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Azkaban",
+      "introducedIn": 2,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Named in book 2 (Hagrid is sent there)."
+    },
+    {
+      "term": "Gilderoy",
+      "introducedIn": 2,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Sirius Black",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Padfoot"
+      ],
+      "notes": "Named once in book 1 (Hagrid's motorbike); Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Sirius",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Also a star name, so HP pages only."
+    },
+    {
+      "term": "Remus Lupin",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Professor Lupin",
+        "Moony"
+      ]
+    },
+    {
+      "term": "Lupin",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Peter Pettigrew",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Wormtail"
+      ]
+    },
+    {
+      "term": "Pettigrew",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Buckbeak",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Dementor",
+      "introducedIn": 3,
+      "type": "creature",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Dementors"
+      ]
+    },
+    {
+      "term": "Patronus",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Marauder's Map",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Time-Turner",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Crookshanks",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sybill Trelawney",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Trelawney"
+      ]
+    },
+    {
+      "term": "Animagus",
+      "introducedIn": 3,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Prongs",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Cho Chang",
+      "introducedIn": 3,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hogsmeade",
+      "introducedIn": 3,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Mentioned earlier; first visited in book 3."
+    },
+    {
+      "term": "Cedric Diggory",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Diggory"
+      ]
+    },
+    {
+      "term": "Cedric",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Barty Crouch",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Barty Crouch Jr",
+        "Bartemius Crouch"
+      ]
+    },
+    {
+      "term": "Mad-Eye Moody",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Alastor Moody",
+        "Mad-Eye"
+      ]
+    },
+    {
+      "term": "Moody",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Triwizard Tournament",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Triwizard"
+      ]
+    },
+    {
+      "term": "Viktor Krum",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Krum"
+      ]
+    },
+    {
+      "term": "Fleur Delacour",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Durmstrang",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Beauxbatons",
+      "introducedIn": 4,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Rita Skeeter",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Portkey",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Death Eater",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Death Eaters"
+      ]
+    },
+    {
+      "term": "Pensieve",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Winky",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Bertha Jorkins",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Ludo Bagman",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Igor Karkaroff",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "aliases": [
+        "Karkaroff"
+      ]
+    },
+    {
+      "term": "Madame Maxime",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Yule Ball",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Priori Incantatem",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Nagini",
+      "introducedIn": 4,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Dark Mark",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Graveyard",
+      "introducedIn": 4,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "'the graveyard' is shorthand for the book-4 ending on HP pages."
+    },
+    {
+      "term": "Dolores Umbridge",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Umbridge"
+      ]
+    },
+    {
+      "term": "Luna Lovegood",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Luna",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Nymphadora Tonks",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Tonks"
+      ]
+    },
+    {
+      "term": "Kingsley Shacklebolt",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Shacklebolt"
+      ]
+    },
+    {
+      "term": "Kingsley",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "term": "Bellatrix Lestrange",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Bellatrix"
+      ],
+      "notes": "'Lestrange' is heard in book 4's Pensieve; her full role is book 5."
+    },
+    {
+      "term": "Dumbledore's Army",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Grimmauld Place",
+      "introducedIn": 5,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Kreacher",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Thestral",
+      "introducedIn": 5,
+      "type": "creature",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Thestrals"
+      ]
+    },
+    {
+      "term": "Grawp",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Department of Mysteries",
+      "introducedIn": 5,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hall of Prophecy",
+      "introducedIn": 5,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Occlumency",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Inquisitorial Squad",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "The Quibbler",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Marietta Edgecombe",
+      "introducedIn": 5,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Order of the Phoenix",
+      "introducedIn": 5,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Also book 5's title; the group itself is a book-5 reveal."
+    },
+    {
+      "term": "Horcrux",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Horcruxes"
+      ]
+    },
+    {
+      "term": "Half-Blood Prince",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Also book 6's title."
+    },
+    {
+      "term": "Horace Slughorn",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Slughorn"
+      ]
+    },
+    {
+      "term": "Felix Felicis",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Inferi",
+      "introducedIn": 6,
+      "type": "creature",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Inferius"
+      ]
+    },
+    {
+      "term": "Merope Gaunt",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Merope"
+      ]
+    },
+    {
+      "term": "Marvolo Gaunt",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Morfin",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Hepzibah Smith",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Unbreakable Vow",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Sectumsempra",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Fenrir Greyback",
+      "introducedIn": 6,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "aliases": [
+        "Greyback"
+      ]
+    },
+    {
+      "term": "Amortentia",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Vanishing Cabinet",
+      "introducedIn": 6,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "One appears in book 2; its role is book 6."
+    },
+    {
+      "term": "Deathly Hallows",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Also book 7's title."
+    },
+    {
+      "term": "Elder Wand",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Resurrection Stone",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Peverell",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "aliases": [
+        "Peverells"
+      ]
+    },
+    {
+      "term": "Gellert Grindelwald",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Grindelwald"
+      ],
+      "notes": "Named on a Chocolate Frog card in book 1; Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Bathilda Bagshot",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Named as a textbook author in book 1; Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Godric's Hollow",
+      "introducedIn": 7,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Shell Cottage",
+      "introducedIn": 7,
+      "type": "place",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Xenophilius Lovegood",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "high",
+      "wikiChecked": false,
+      "aliases": [
+        "Xenophilius"
+      ]
+    },
+    {
+      "term": "Malfoy Manor",
+      "introducedIn": 7,
+      "type": "place",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Battle of Hogwarts",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "high",
+      "wikiChecked": false
+    },
+    {
+      "term": "Snatchers",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    },
+    {
+      "term": "Regulus Black",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "'R.A.B.' is the book-6 cliffhanger; who it is, is book 7."
+    },
+    {
+      "term": "Aberforth",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true,
+      "notes": "Mentioned in passing earlier; Placed later than its likely first mention, to be safe."
+    },
+    {
+      "term": "Albus Severus",
+      "introducedIn": 7,
+      "type": "character",
+      "confidence": "medium",
+      "wikiChecked": false,
+      "notes": "Epilogue."
+    },
+    {
+      "term": "The Prince's Tale",
+      "introducedIn": 7,
+      "type": "concept",
+      "confidence": "medium",
+      "wikiChecked": false
+    }
+  ],
+  "events": [
+    {
+      "id": "Tom Riddle is Voldemort",
+      "subjects": [
+        "Tom Riddle",
+        "Riddle"
+      ],
+      "cues": [
+        "Voldemort",
+        "Lord Voldemort",
+        "anagram",
+        "You-Know-Who",
+        "Dark Lord"
+      ],
+      "happensIn": 2,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Ginny opened the Chamber",
+      "subjects": [
+        "Ginny"
+      ],
+      "cues": [
+        "Chamber of Secrets",
+        "opened the Chamber",
+        "diary",
+        "possessed"
+      ],
+      "happensIn": 2,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Lockhart is a fraud",
+      "subjects": [
+        "Lockhart"
+      ],
+      "cues": [
+        "fraud",
+        "Memory Charm",
+        "Obliviate",
+        "lost his memory",
+        "stole"
+      ],
+      "happensIn": 2,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Sirius is innocent",
+      "subjects": [
+        "Sirius"
+      ],
+      "cues": [
+        "innocent",
+        "framed",
+        "Pettigrew",
+        "godfather",
+        "Wormtail",
+        "Scabbers"
+      ],
+      "happensIn": 3,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Scabbers is Pettigrew",
+      "subjects": [
+        "Scabbers"
+      ],
+      "cues": [
+        "Pettigrew",
+        "Wormtail",
+        "Animagus",
+        "rat was"
+      ],
+      "happensIn": 3,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Lupin is a werewolf",
+      "subjects": [
+        "Lupin"
+      ],
+      "cues": [
+        "werewolf",
+        "lycanthropy",
+        "full moon"
+      ],
+      "happensIn": 3,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Cedric dies",
+      "subjects": [
+        "Cedric",
+        "Diggory"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral",
+        "Kill the spare"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Voldemort returns",
+      "subjects": [
+        "Voldemort",
+        "Dark Lord",
+        "You-Know-Who"
+      ],
+      "cues": [
+        "returns",
+        "rebirth",
+        "comes back",
+        "graveyard",
+        "cauldron"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Moody is Barty Crouch Jr",
+      "subjects": [
+        "Moody",
+        "Mad-Eye",
+        "Crouch"
+      ],
+      "cues": [
+        "impostor",
+        "Polyjuice",
+        "Barty Crouch Jr",
+        "trunk",
+        "fake Moody"
+      ],
+      "happensIn": 4,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Sirius dies",
+      "subjects": [
+        "Sirius"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral",
+        "veil",
+        "archway",
+        "Bellatrix"
+      ],
+      "happensIn": 5,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "The prophecy",
+      "subjects": [
+        "prophecy",
+        "Neville"
+      ],
+      "cues": [
+        "Neville",
+        "either must die",
+        "neither can live",
+        "born as the seventh month dies"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Snape's worst memory",
+      "subjects": [
+        "Snape",
+        "James"
+      ],
+      "cues": [
+        "worst memory",
+        "bullied",
+        "Snivellus",
+        "Mudblood"
+      ],
+      "happensIn": 5,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Snape kills Dumbledore",
+      "subjects": [
+        "Snape"
+      ],
+      "cues": [
+        "killed Dumbledore",
+        "kills Dumbledore",
+        "kill Dumbledore",
+        "Astronomy Tower",
+        "Severus please"
+      ],
+      "happensIn": 6,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Dumbledore dies",
+      "subjects": [
+        "Dumbledore"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral",
+        "Astronomy Tower",
+        "tomb",
+        "white tomb"
+      ],
+      "happensIn": 6,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Snape is the Half-Blood Prince",
+      "subjects": [
+        "Snape",
+        "Half-Blood Prince"
+      ],
+      "cues": [
+        "Half-Blood Prince",
+        "Snape's book",
+        "potions book"
+      ],
+      "happensIn": 6,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Draco's mission",
+      "subjects": [
+        "Draco",
+        "Malfoy"
+      ],
+      "cues": [
+        "Death Eater",
+        "Dark Mark",
+        "kill Dumbledore",
+        "Vanishing Cabinet",
+        "mission"
+      ],
+      "happensIn": 6,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry and Ginny",
+      "subjects": [
+        "Ginny"
+      ],
+      "cues": [
+        "kiss",
+        "kissed",
+        "dating",
+        "girlfriend",
+        "boyfriend",
+        "married"
+      ],
+      "happensIn": 6,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Hedwig dies",
+      "subjects": [
+        "Hedwig"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Mad-Eye dies",
+      "subjects": [
+        "Mad-Eye",
+        "Moody"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Dobby dies",
+      "subjects": [
+        "Dobby"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral",
+        "free elf",
+        "Shell Cottage"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Fred dies",
+      "subjects": [
+        "Fred",
+        "Fred Weasley"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Lupin and Tonks die",
+      "subjects": [
+        "Lupin",
+        "Tonks",
+        "Remus"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral",
+        "Teddy"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Snape dies",
+      "subjects": [
+        "Snape",
+        "Severus"
+      ],
+      "cues": [
+        "die",
+        "dies",
+        "died",
+        "dying",
+        "dead",
+        "death",
+        "killed",
+        "kills",
+        "killing",
+        "murder*",
+        "slain",
+        "executed",
+        "killed by",
+        "Avada Kedavra",
+        "funeral",
+        "Nagini",
+        "Shrieking Shack",
+        "Look at me"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Snape's loyalty",
+      "subjects": [
+        "Snape",
+        "Severus"
+      ],
+      "cues": [
+        "loved Lily",
+        "double agent",
+        "on Dumbledore's side",
+        "redemption"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry is a Horcrux",
+      "subjects": [
+        "Harry"
+      ],
+      "cues": [
+        "is a Horcrux",
+        "was a Horcrux",
+        "seventh Horcrux",
+        "accidental Horcrux",
+        "must die"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Harry walks into the forest",
+      "subjects": [
+        "Harry"
+      ],
+      "cues": [
+        "comes back to life",
+        "came back to life",
+        "resurrect*",
+        "walks to his death",
+        "into the forest to die"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Neville kills Nagini",
+      "subjects": [
+        "Neville"
+      ],
+      "cues": [
+        "Nagini",
+        "sword of Gryffindor",
+        "Sorting Hat"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Voldemort dies",
+      "subjects": [
+        "Voldemort",
+        "Dark Lord",
+        "Tom Riddle"
+      ],
+      "cues": [
+        "final battle",
+        "Elder Wand",
+        "kills Voldemort",
+        "killed Voldemort",
+        "Voldemort dies",
+        "Voldemort is killed",
+        "defeats Voldemort for good",
+        "Harry defeats Voldemort"
+      ],
+      "happensIn": 7,
+      "confidence": "high",
+      "wikiChecked": false,
+      "notes": "No plain death words: 'Voldemort killed Harry's parents' is book-1 backstory.",
+      "needsContext": true
+    },
+    {
+      "id": "Ron and Hermione",
+      "subjects": [
+        "Hermione"
+      ],
+      "cues": [
+        "kiss Ron",
+        "kissed Ron",
+        "married Ron",
+        "Ron and Hermione kiss"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "Kreacher and Regulus",
+      "subjects": [
+        "Kreacher",
+        "Regulus"
+      ],
+      "cues": [
+        "locket",
+        "R.A.B.",
+        "Regulus"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    },
+    {
+      "id": "The epilogue",
+      "subjects": [
+        "Harry",
+        "Ginny",
+        "Albus"
+      ],
+      "cues": [
+        "nineteen years later",
+        "19 years later",
+        "Albus Severus",
+        "Lily Luna",
+        "James Sirius",
+        "epilogue"
+      ],
+      "happensIn": 7,
+      "confidence": "medium",
+      "wikiChecked": false,
+      "needsContext": true
+    }
+  ]
+}
